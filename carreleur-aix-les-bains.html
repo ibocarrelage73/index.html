@@ -14,32 +14,39 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HomeConstructionBusiness",
-      "name": "IBO CARRELAGE — Secteur Aix-les-Bains & Lac du Bourget",
-      "url": "https://www.ibocarrelage.com/carreleur-aix-les-bains.html",
-      "telephone": "+33760501110",
-      "email": "Ibocarrelage73@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
-        "postalCode": "73000",
-        "addressRegion": "Savoie",
-        "addressCountry": "FR"
-      },
-      "areaServed": [
-        { "@type": "City", "name": "Aix-les-Bains" },
-        { "@type": "City", "name": "Tresserve" },
-        { "@type": "City", "name": "Viviers-du-Lac" },
-        { "@type": "City", "name": "Le Bourget-du-Lac" },
-        { "@type": "City", "name": "Grésy-sur-Aix" },
-        { "@type": "City", "name": "Drumettaz-Clarafond" }
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "48"
-      }
+      "@graph": [
+        {
+          "@type": "HomeConstructionBusiness",
+          "name": "IBO CARRELAGE — Secteur Aix-les-Bains & Lac du Bourget",
+          "url": "https://www.ibocarrelage.com/carreleur-aix-les-bains.html",
+          "telephone": "+33760501110",
+          "email": "Ibocarrelage73@gmail.com",
+          "priceRange": "€€",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "243 Rue de Gonrat",
+            "addressLocality": "Bassens - Chambéry",
+            "postalCode": "73000",
+            "addressRegion": "Savoie",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Aix-les-Bains" },
+            { "@type": "City", "name": "Tresserve" },
+            { "@type": "City", "name": "Viviers-du-Lac" },
+            { "@type": "City", "name": "Le Bourget-du-Lac" },
+            { "@type": "City", "name": "Grésy-sur-Aix" },
+            { "@type": "City", "name": "Drumettaz-Clarafond" }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.ibocarrelage.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Carreleur Aix-les-Bains", "item": "https://www.ibocarrelage.com/carreleur-aix-les-bains.html" }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -49,7 +56,7 @@
         tailwind.config = { theme: { extend: { colors: { brand: { red: '#E03C31', dark: '#111111', gray: '#F8F9FA' } }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }
     </script>
 </head>
-<body class="bg-white text-brand-dark antialiased">
+<body class="bg-white text-brand-dark antialiased pb-20 md:pb-0">
 
     <header class="fixed w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
         <nav class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
@@ -78,8 +85,8 @@
                 <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20carrelage%20sur%20le%20secteur%20d'Aix-les-Bains." target="_blank" rel="noopener noreferrer" class="bg-brand-red text-white px-8 py-4 rounded-2xl font-black text-base hover:bg-red-700 transition">
                     DEVIS GRATUIT AIX-LES-BAINS →
                 </a>
-                <a href="index.html#simulateur" class="bg-white/10 border border-white/20 text-white px-8 py-4 rounded-2xl font-bold text-base hover:bg-white/20 transition">
-                    Simuler la durée de mon chantier
+                <a href="index.html#realisations" class="bg-white/10 border border-white/20 text-white px-8 py-4 rounded-2xl font-bold text-base hover:bg-white/20 transition">
+                    Voir nos réalisations &amp; chantiers
                 </a>
             </div>
         </div>
@@ -113,14 +120,25 @@
 
             <div class="grid md:grid-cols-2 gap-6">
                 <img src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" loading="lazy" alt="Rénovation salle de bain carrelage coupe 45 degrés Aix-les-Bains Savoie" class="w-full h-80 object-cover rounded-2xl">
-                <img src="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp" loading="lazy" alt="Terrasse carrelage extérieur découpe arrondie sur mesure Savoie" class="w-full h-80 object-cover rounded-2xl">
+                <img src="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp.jpg" loading="lazy" alt="Terrasse carrelage extérieur découpe arrondie sur mesure Savoie" class="w-full h-80 object-cover rounded-2xl">
             </div>
         </div>
     </section>
 
     <footer class="bg-[#0A0A0A] text-white py-12 text-center text-xs text-gray-400">
-        <p class="font-bold text-white mb-2">IBO CARRELAGE — Carreleur Aix-les-Bains &amp; Chambéry • 5,0/5 (48 avis Google) • Garantie Décennale</p>
-        <p><a href="index.html" class="text-brand-red underline">Retour au site officiel www.ibocarrelage.com</a> • Tél : 07 60 50 11 10</p>
+        <p class="font-bold text-white mb-2">IBO CARRELAGE — Carreleur Aix-les-Bains &amp; Chambéry • 5,0/5 (50 avis Google) • Garantie Décennale</p>
+        <div class="flex flex-wrap justify-center gap-6 font-bold text-white mt-3">
+            <a href="index.html" class="text-brand-red underline">Accueil</a>
+            <a href="carreleur-annecy.html" class="hover:text-brand-red">Annecy</a>
+            <a href="carreleur-albertville.html" class="hover:text-brand-red">Albertville</a>
+            <a href="carreleur-chalet-luxe-stations-ski.html" class="hover:text-brand-red">Stations de Ski</a>
+            <span>Tél : 07 60 50 11 10</span>
+        </div>
     </footer>
+
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#111111]/95 backdrop-blur-md border-t border-white/15 grid grid-cols-2 text-xs font-black">
+        <a href="tel:+33760501110" class="flex items-center justify-center gap-2 py-4 text-white border-r border-white/10">APPELER</a>
+        <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Aix-les-Bains." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
+    </div>
 </body>
 </html>
