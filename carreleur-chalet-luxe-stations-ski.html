@@ -14,57 +14,59 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HomeConstructionBusiness",
-      "name": "IBO CARRELAGE — Chalets de Prestige & Stations Alpins",
-      "url": "https://www.ibocarrelage.com/carreleur-chalet-luxe-stations-ski.html",
-      "telephone": "+33760501110",
-      "email": "Ibocarrelage73@gmail.com",
-      "priceRange": "€€€",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
-        "postalCode": "73000",
-        "addressRegion": "Savoie",
-        "addressCountry": "FR"
-      },
-      "areaServed": [
-        { "@type": "Place", "name": "Courchevel 1850, Moriond, Village, Le Praz" },
-        { "@type": "Place", "name": "Méribel & Les Allues" },
-        { "@type": "Place", "name": "Val Thorens & Les Belleville" },
-        { "@type": "Place", "name": "Val d'Isère & Tignes" },
-        { "@type": "Place", "name": "Megève & Pays du Mont-Blanc" },
-        { "@type": "Place", "name": "Les Arcs, La Plagne & La Rosière" },
-        { "@type": "Place", "name": "Valloire & Maurienne" }
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "48"
-      }
-    }
-    </script>
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
+      "@graph": [
         {
-          "@type": "Question",
-          "name": "Intervenez-vous en intersaison dans les stations de ski (Courchevel, Méribel, Val d'Isère, Megève) ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Oui, nous organisons nos plannings spécialement pour les fenêtres d'intersaison (printemps et automne) afin de livrer vos chalets et appartements de montagne avant l'ouverture des pistes, avec une cadence allant jusqu'à 1 chalet complet par semaine."
-          }
+          "@type": "HomeConstructionBusiness",
+          "name": "IBO CARRELAGE — Chalets de Prestige & Stations Alpines",
+          "url": "https://www.ibocarrelage.com/carreleur-chalet-luxe-stations-ski.html",
+          "telephone": "+33760501110",
+          "email": "Ibocarrelage73@gmail.com",
+          "priceRange": "€€€",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "243 Rue de Gonrat",
+            "addressLocality": "Bassens - Chambéry",
+            "postalCode": "73000",
+            "addressRegion": "Savoie",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            { "@type": "Place", "name": "Courchevel 1850, Moriond, Village, Le Praz" },
+            { "@type": "Place", "name": "Méribel & Les Allues" },
+            { "@type": "Place", "name": "Val Thorens & Les Belleville" },
+            { "@type": "Place", "name": "Val d'Isère & Tignes" },
+            { "@type": "Place", "name": "Megève & Pays du Mont-Blanc" },
+            { "@type": "Place", "name": "Les Arcs, La Plagne & La Rosière" },
+            { "@type": "Place", "name": "Valloire & Maurienne" }
+          ]
         },
         {
-          "@type": "Question",
-          "name": "Quels matériaux et formats posez-vous dans les chalets de prestige ?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "De A à Z, nous posons tous les formats : pierre naturelle, ardoise, imitation vieux bois, zellige artisanal, carreau métro, mosaïque d'espace bien-être (spa, hammam, sauna) ainsi que les dalles grand format avec coupes à 45° polies."
-          }
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.ibocarrelage.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Chalets de Luxe & Stations de Ski", "item": "https://www.ibocarrelage.com/carreleur-chalet-luxe-stations-ski.html" }
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Intervenez-vous en intersaison dans les stations de ski (Courchevel, Méribel, Val d'Isère, Megève) ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Oui, nous organisons nos plannings spécialement pour les fenêtres d'intersaison (printemps et automne) afin de livrer vos chalets et appartements de montagne avant l'ouverture des pistes, avec une cadence allant jusqu'à 1 chalet complet par semaine."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Quels matériaux et formats posez-vous dans les chalets de prestige ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "De A à Z, nous posons tous les formats : pierre naturelle, ardoise, imitation vieux bois, zellige artisanal, carreau métro, mosaïque d'espace bien-être (spa, hammam, sauna) ainsi que les dalles grand format avec coupes à 45° polies."
+              }
+            }
+          ]
         }
       ]
     }
@@ -78,7 +80,7 @@
         }
     </script>
 </head>
-<body class="bg-white text-brand-dark antialiased">
+<body class="bg-white text-brand-dark antialiased pb-20 md:pb-0">
 
     <header class="fixed w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
         <nav class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
@@ -167,8 +169,19 @@
     </section>
 
     <footer class="bg-[#0A0A0A] text-white py-12 text-center text-xs text-gray-400">
-        <p class="font-bold text-white mb-2">IBO CARRELAGE — 243 Rue de Gonrat, 73000 Bassens - Chambéry • Garantie Décennale Active</p>
-        <p><a href="index.html" class="text-brand-red underline">Retour au site officiel www.ibocarrelage.com</a> • Tél : 07 60 50 11 10</p>
+        <p class="font-bold text-white mb-2">IBO CARRELAGE — 243 Rue de Gonrat, 73000 Bassens - Chambéry • 5,0/5 (50 avis Google) • Garantie Décennale Active</p>
+        <div class="flex flex-wrap justify-center gap-6 font-bold text-white mt-3">
+            <a href="index.html" class="text-brand-red underline">Accueil</a>
+            <a href="carreleur-aix-les-bains.html" class="hover:text-brand-red">Aix-les-Bains</a>
+            <a href="carreleur-annecy.html" class="hover:text-brand-red">Annecy</a>
+            <a href="carreleur-albertville.html" class="hover:text-brand-red">Albertville</a>
+            <span>Tél : 07 60 50 11 10</span>
+        </div>
     </footer>
+
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#111111]/95 backdrop-blur-md border-t border-white/15 grid grid-cols-2 text-xs font-black">
+        <a href="tel:+33760501110" class="flex items-center justify-center gap-2 py-4 text-white border-r border-white/10">APPELER</a>
+        <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20pour%20un%20chalet%20/%20station." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
+    </div>
 </body>
 </html>
