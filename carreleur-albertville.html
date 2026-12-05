@@ -14,33 +14,40 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HomeConstructionBusiness",
-      "name": "IBO CARRELAGE — Secteur Albertville, Beaufortain & Tarentaise",
-      "url": "https://www.ibocarrelage.com/carreleur-albertville.html",
-      "telephone": "+33760501110",
-      "email": "Ibocarrelage73@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
-        "postalCode": "73000",
-        "addressRegion": "Savoie",
-        "addressCountry": "FR"
-      },
-      "areaServed": [
-        { "@type": "City", "name": "Albertville" },
-        { "@type": "City", "name": "Ugine" },
-        { "@type": "City", "name": "Gilly-sur-Isère" },
-        { "@type": "City", "name": "Tours-en-Savoie" },
-        { "@type": "City", "name": "Beaufort" },
-        { "@type": "City", "name": "Moûtiers" },
-        { "@type": "City", "name": "Bourg-Saint-Maurice" }
-      ],
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "48"
-      }
+      "@graph": [
+        {
+          "@type": "HomeConstructionBusiness",
+          "name": "IBO CARRELAGE — Secteur Albertville, Beaufortain & Tarentaise",
+          "url": "https://www.ibocarrelage.com/carreleur-albertville.html",
+          "telephone": "+33760501110",
+          "email": "Ibocarrelage73@gmail.com",
+          "priceRange": "€€",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "243 Rue de Gonrat",
+            "addressLocality": "Bassens - Chambéry",
+            "postalCode": "73000",
+            "addressRegion": "Savoie",
+            "addressCountry": "FR"
+          },
+          "areaServed": [
+            { "@type": "City", "name": "Albertville" },
+            { "@type": "City", "name": "Ugine" },
+            { "@type": "City", "name": "Gilly-sur-Isère" },
+            { "@type": "City", "name": "Tours-en-Savoie" },
+            { "@type": "City", "name": "Beaufort" },
+            { "@type": "City", "name": "Moûtiers" },
+            { "@type": "City", "name": "Bourg-Saint-Maurice" }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.ibocarrelage.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Carreleur Albertville", "item": "https://www.ibocarrelage.com/carreleur-albertville.html" }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -50,7 +57,7 @@
         tailwind.config = { theme: { extend: { colors: { brand: { red: '#E03C31', dark: '#111111', gray: '#F8F9FA' } }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }
     </script>
 </head>
-<body class="bg-white text-brand-dark antialiased">
+<body class="bg-white text-brand-dark antialiased pb-20 md:pb-0">
 
     <header class="fixed w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm">
         <nav class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
@@ -120,8 +127,19 @@
     </section>
 
     <footer class="bg-[#0A0A0A] text-white py-12 text-center text-xs text-gray-400">
-        <p class="font-bold text-white mb-2">IBO CARRELAGE — Bassens, Chambéry, Albertville &amp; Tarentaise • Garantie Décennale Active</p>
-        <p><a href="index.html" class="text-brand-red underline">Retour au site officiel www.ibocarrelage.com</a> • Tél : 07 60 50 11 10</p>
+        <p class="font-bold text-white mb-2">IBO CARRELAGE — Bassens, Chambéry, Albertville &amp; Tarentaise • 5,0/5 (50 avis Google) • Garantie Décennale Active</p>
+        <div class="flex flex-wrap justify-center gap-6 font-bold text-white mt-3">
+            <a href="index.html" class="text-brand-red underline">Accueil</a>
+            <a href="carreleur-aix-les-bains.html" class="hover:text-brand-red">Aix-les-Bains</a>
+            <a href="carreleur-annecy.html" class="hover:text-brand-red">Annecy</a>
+            <a href="carreleur-chalet-luxe-stations-ski.html" class="hover:text-brand-red">Stations de Ski</a>
+            <span>Tél : 07 60 50 11 10</span>
+        </div>
     </footer>
+
+    <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#111111]/95 backdrop-blur-md border-t border-white/15 grid grid-cols-2 text-xs font-black">
+        <a href="tel:+33760501110" class="flex items-center justify-center gap-2 py-4 text-white border-r border-white/10">APPELER</a>
+        <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20%C3%A0%20Albertville." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
+    </div>
 </body>
 </html>
