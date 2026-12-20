@@ -1817,13 +1817,15 @@
             document.getElementById('ibo-assistant-launcher').classList.remove('hidden');
         }
 
-        function normaliserTexte(str) {
+       function normaliserTexte(str) {
             return str.toLowerCase()
                 .normalize("NFD")
                 .replace(/[\u0300-\u036f]/g, "")
+                .replace(/²/g, "2")
                 .replace(/[^a-z0-9\s]/g, " ")
                 .replace(/\s+/g, " ")
                 .trim();
+        }
         }
 
         function ajouterBulleMessage(htmlContent, estClient) {
