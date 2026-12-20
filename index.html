@@ -1799,10 +1799,13 @@
                 "Description du projet :\n" + msg;
         }
 
-        function envoyerDevisWhatsApp(e) {
+       function envoyerDevisWhatsApp(e) {
             e.preventDefault();
             var texte = encodeURIComponent(recupererDonneesFormulaire());
             window.open("https://wa.me/33760501110?text=" + texte, "_blank", "noopener,noreferrer");
+            setTimeout(function() {
+                window.location.href = "merci.html";
+            }, 400);
         }
 
         function envoyerDevisMail() {
@@ -1817,6 +1820,9 @@
             var sujet = encodeURIComponent("Demande de devis (" + profil + ") - " + lieu + " (" + surface + ")");
             var corps = encodeURIComponent(recupererDonneesFormulaire());
             window.location.href = "mailto:Ibocarrelage73@gmail.com?subject=" + sujet + "&body=" + corps;
+            setTimeout(function() {
+                window.location.href = "merci.html";
+            }, 600);
         }
 
         var historiqueQuestionsClient = [];
