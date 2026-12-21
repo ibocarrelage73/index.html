@@ -3,6 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LM3N53R23R"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LM3N53R23R');
+    </script>
     <title>Chape Liquide &amp; Mousse Projetée Savoie (73) | IBO</title>
     <meta name="description" content="Chape liquide et mousse polyuréthane projetée en Savoie : isolation et planéité parfaite sur plancher chauffant avant carrelage. Devis sous 48h.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -138,6 +146,13 @@
       "email": "Ibocarrelage73@gmail.com",
       "url": "https://www.ibocarrelage.com/",
       "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "50",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
       "taxID": "95399146000015",
       "geo": {
         "@type": "GeoCoordinates",
@@ -434,7 +449,7 @@
                     <h3 class="text-lg font-black text-brand-dark mb-3">Quel est le prix d'une chape liquide au m² ?</h3>
                     <p class="text-sm text-gray-600 leading-relaxed">Le prix dépend de la surface, de l'épaisseur, du type de chape (anhydrite ou ciment) et de l'isolation associée. Nous ne donnons pas de prix au m² sans visite : le devis gratuit après visite technique vous donne un prix ferme, poste par poste, sous 48h à Chambéry et en Savoie.</p>
                 </div>
-            <p class="text-sm text-gray-600 mt-8">Voir aussi : <a href="isolation-mousse-projetee-chambery.html" class="text-brand-red font-bold hover:underline">l'isolation par mousse projetée</a>, <a href="carrelage-grand-format-coupe-45-chambery.html" class="text-brand-red font-bold hover:underline">la pose de carrelage grand format</a> et <a href="index.html#contact" class="text-brand-red font-bold hover:underline">demander un devis gratuit</a>.</p>
+            <p class="text-sm text-gray-600 mt-8">Voir aussi : <a href="isolation-mousse-projetee-chambery.html" class="text-brand-red font-bold hover:underline">l'isolation par mousse projetée</a>, <a href="carrelage-grand-format-coupe-45-chambery.html" class="text-brand-red font-bold hover:underline">la pose de carrelage grand format</a>, <a href="renovation-salle-de-bain-chambery.html" class="text-brand-red font-bold hover:underline">la rénovation de salle de bain</a>, <a href="prix-pose-carrelage-chambery.html" class="text-brand-red font-bold hover:underline">nos prix de pose</a> et <a href="index.html#contact" class="text-brand-red font-bold hover:underline">demander un devis gratuit</a>.</p>
         </div>
     </section>
 
@@ -455,5 +470,24 @@
         <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20chape%20liquide." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
     </div>
 
+
+    <script>
+    // IBO CARRELAGE — suivi des conversions (s'active automatiquement des que GA4 est installe ; sans effet sinon)
+    (function () {
+      function iboEvent(name, params) { if (typeof gtag === 'function') { gtag('event', name, params || {}); } }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('wa.me') > -1 || h.indexOf('api.whatsapp') > -1) { iboEvent('whatsapp_click', { link_url: h }); }
+        else if (h.indexOf('tel:') === 0) { iboEvent('phone_click', { link_url: h }); }
+        else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
+      });
+      var f = document.getElementById('form-devis');
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+    })();
+    </script>
 </body>
 </html>

@@ -3,6 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LM3N53R23R"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LM3N53R23R');
+    </script>
     <title>Carreleur Challes-les-Eaux (73) | IBO CARRELAGE</title>
     <meta name="description" content="Carreleur à Challes-les-Eaux : douches à l'italienne, niches encastrées, imitation pierre et rénovation de sols. Devis gratuit 48h. Pose soignée et garantie.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -57,6 +65,13 @@
       "email": "Ibocarrelage73@gmail.com",
       "taxID": "95399146000015",
       "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "50",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
@@ -245,6 +260,7 @@
             <h2 class="text-3xl md:text-4xl font-black text-brand-dark tracking-tight mb-6">Prix de pose à Challes-les-Eaux</h2>
             <p class="text-gray-600 leading-relaxed mb-6">Notre pose de sol démarre à <strong>30 €/m² HT</strong> en formats standards (60×60) et monte à <strong>60-80 €/m² HT</strong> pour la mosaïque, le zellige, le chevron et les coupes à 45°, colle, joints et consommables inclus (hors fourniture des carreaux, TVA en sus). La faïence murale est chiffrée sur devis après visite technique obligatoire (étanchéité, niches et habillages font varier le prix). Ces tarifs sont indicatifs : le prix exact de votre chantier à Challes-les-Eaux est fixé par un devis gratuit et détaillé après visite technique. Retrouvez la grille complète et des exemples de budgets sur notre <a href="prix-pose-carrelage-chambery.html" class="text-brand-red font-bold hover:underline">page des prix de pose à Chambéry</a>.</p>
             <p class="text-gray-600 leading-relaxed mb-6">Découvrez aussi nos prestations de <a href="douche-italienne-chambery.html" class="text-brand-red font-bold hover:underline">douche à l'italienne</a>, de <a href="renovation-salle-de-bain-chambery.html" class="text-brand-red font-bold hover:underline">rénovation de salle de bain</a> et de <a href="credence-cuisine-carrelage-chambery.html" class="text-brand-red font-bold hover:underline">crédence de cuisine en carrelage</a>, réalisées à Challes-les-Eaux et dans tout le Grand Chambéry.</p>
+            <p class="text-gray-600 leading-relaxed mb-6">Pour les maisons neuves et les rénovations lourdes à Challes-les-Eaux, nous préparons aussi le sol de A à Z avant la pose : <a href="isolation-mousse-projetee-chambery.html" class="text-brand-red font-bold hover:underline">isolation par mousse polyuréthane projetée</a> et <a href="chape-liquide-mousse-projetee-savoie.html" class="text-brand-red font-bold hover:underline">chape liquide</a> sur plancher chauffant ou dalle, puis carrelage grand format — un seul interlocuteur, une seule garantie décennale, du support à la finition.</p>
             <p class="text-sm text-gray-600">Communes voisines : <a href="carreleur-saint-alban-leysse.html" class="text-brand-red font-bold hover:underline">Carreleur à Saint-Alban-Leysse</a> • <a href="carreleur-la-ravoire.html" class="text-brand-red font-bold hover:underline">Carreleur à La Ravoire</a> • <a href="carreleur-bassens.html" class="text-brand-red font-bold hover:underline">Carreleur à Bassens</a>.</p>
         </div>
     </section>
@@ -297,5 +313,24 @@
         <a href="tel:+33760501110" class="flex items-center justify-center gap-2 py-4 text-white border-r border-white/10">APPELER</a>
         <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20carrelage%20%C3%A0%20Challes%2Dles%2DEaux." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
     </div>
+
+    <script>
+    // IBO CARRELAGE — suivi des conversions (s'active automatiquement des que GA4 est installe ; sans effet sinon)
+    (function () {
+      function iboEvent(name, params) { if (typeof gtag === 'function') { gtag('event', name, params || {}); } }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('wa.me') > -1 || h.indexOf('api.whatsapp') > -1) { iboEvent('whatsapp_click', { link_url: h }); }
+        else if (h.indexOf('tel:') === 0) { iboEvent('phone_click', { link_url: h }); }
+        else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
+      });
+      var f = document.getElementById('form-devis');
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+    })();
+    </script>
 </body>
 </html>

@@ -3,6 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LM3N53R23R"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LM3N53R23R');
+    </script>
     <title>Crédence Cuisine Carrelage Chambéry | IBO CARRELAGE</title>
     <meta name="description" content="Crédence de cuisine en carrelage à Chambéry : carreau métro, zellige, mosaïque, joints fins, angles à 45°. Prix sur devis après visite technique. Artisan CAP, devis 48h.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -57,6 +65,13 @@
       "email": "Ibocarrelage73@gmail.com",
       "taxID": "95399146000015",
       "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "50",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
@@ -358,5 +373,24 @@
         <a href="tel:+33760501110" class="flex items-center justify-center gap-2 py-4 text-white border-r border-white/10">APPELER</a>
         <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20pour%20une%20cr%C3%A9dence%20de%20cuisine%20%C3%A0%20Chamb%C3%A9ry." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
     </div>
+
+    <script>
+    // IBO CARRELAGE — suivi des conversions (s'active automatiquement des que GA4 est installe ; sans effet sinon)
+    (function () {
+      function iboEvent(name, params) { if (typeof gtag === 'function') { gtag('event', name, params || {}); } }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('wa.me') > -1 || h.indexOf('api.whatsapp') > -1) { iboEvent('whatsapp_click', { link_url: h }); }
+        else if (h.indexOf('tel:') === 0) { iboEvent('phone_click', { link_url: h }); }
+        else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
+      });
+      var f = document.getElementById('form-devis');
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+    })();
+    </script>
 </body>
 </html>
