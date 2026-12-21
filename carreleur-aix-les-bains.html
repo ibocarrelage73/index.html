@@ -149,16 +149,11 @@
 }
     </script>
 
-        <link rel="preload" as="image" href="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp">
-    <link rel="preconnect" href="https://cdn.tailwindcss.com">
-    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+        <link rel="preload" as="image" href="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" imagesrcset="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery-480w.webp 480w, photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp 765w" imagesizes="100vw">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = { theme: { extend: { colors: { brand: { red: '#E03C31', dark: '#111111', gray: '#F8F9FA' } }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }
-    </script>
 
     <!-- Corrections responsive IBO CARRELAGE (2026) -->
     <style id="ibo-fixes">
@@ -226,6 +221,7 @@
             <div class="flex items-center gap-4">
                 <a href="carreleur-chambery-grand-chambery.html" class="hidden xl:inline text-xs font-bold uppercase tracking-wider text-gray-700 hover:text-brand-red">Grand Chambéry</a>
                 <a href="carrelage-grand-format-coupe-45-chambery.html" class="hidden md:inline text-xs font-bold uppercase tracking-wider text-gray-700 hover:text-brand-red">Grand Format &amp; 45°</a>
+                <a href="realisations.html" class="hidden md:inline text-xs font-bold uppercase tracking-wider text-gray-700 hover:text-brand-red">Réalisations</a>
                 <a href="terrasse-piscine-dalle-sur-plots-savoie.html" class="hidden lg:inline text-xs font-bold uppercase tracking-wider text-gray-700 hover:text-brand-red">Terrasse &amp; Plots</a>
                 <a href="tel:+33760501110" class="bg-brand-dark text-white px-5 py-3 rounded-full text-sm font-bold hover:bg-brand-red transition">
                     07 60 50 11 10
@@ -233,12 +229,12 @@
             </div>
         </nav>
         <div class="xl:hidden border-t border-gray-100 bg-white/95">
-            <div class="ibo-mobile-nav flex items-center gap-1 overflow-x-auto px-4 py-2 text-[11px] font-extrabold uppercase tracking-wide text-gray-700 whitespace-nowrap"><a href="index.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Accueil</a><a href="index.html#prestations" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prestations</a><a href="index.html#realisations" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Réalisations</a><a href="index.html#avis" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Avis</a><a href="prix-pose-carrelage-chambery.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prix</a><a href="index.html#contact" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Devis</a></div>
+            <div class="ibo-mobile-nav flex items-center gap-1 overflow-x-auto px-4 py-2 text-[11px] font-extrabold uppercase tracking-wide text-gray-700 whitespace-nowrap"><a href="index.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Accueil</a><a href="index.html#prestations" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prestations</a><a href="realisations.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Réalisations</a><a href="index.html#avis" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Avis</a><a href="prix-pose-carrelage-chambery.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prix</a><a href="index.html#contact" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Devis</a></div>
         </div>
     </header>
 
     <section class="relative pt-40 pb-20 bg-[#0D0D0D] text-white overflow-hidden">
-        <img width="765" height="1024" src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" alt="" aria-hidden="true" loading="eager" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover opacity-55">
+        <img width="765" height="1024" src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" srcset="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery-480w.webp 480w, photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp 765w" sizes="100vw" alt="" aria-hidden="true" loading="eager" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover opacity-55">
         <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-[#0D0D0D]"></div>
         <div class="max-w-6xl mx-auto px-6 relative z-10">
             <span class="inline-block px-4 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs font-black uppercase tracking-widest text-brand-red mb-6">
@@ -288,8 +284,8 @@
             </div>
 
             <div class="grid md:grid-cols-2 gap-6">
-                <img width="765" height="1024" src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" loading="lazy" decoding="async" alt="Rénovation salle de bain carrelage coupe 45 degrés Aix-les-Bains Savoie" class="w-full h-80 object-cover rounded-2xl">
-                <img width="1600" height="747" src="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp" loading="lazy" decoding="async" alt="Terrasse carrelage extérieur découpe arrondie sur mesure Savoie" class="w-full h-80 object-cover rounded-2xl">
+                <img width="765" height="1024" src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" srcset="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery-480w.webp 480w, photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp 765w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Rénovation salle de bain carrelage coupe 45 degrés Aix-les-Bains Savoie" class="w-full h-80 object-cover rounded-2xl">
+                <img width="1600" height="747" src="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp" srcset="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie-480w.webp 480w, photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie-800w.webp 800w, photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Terrasse carrelage extérieur découpe arrondie sur mesure Savoie" class="w-full h-80 object-cover rounded-2xl">
             </div>
         </div>
     </section>
@@ -342,6 +338,8 @@
             <a href="carreleur-annecy.html" class="hover:text-brand-red">Annecy</a>
             <a href="carreleur-albertville.html" class="hover:text-brand-red">Albertville</a>
             <a href="carreleur-chalet-luxe-stations-ski.html" class="hover:text-brand-red">Stations de Ski</a>
+            <a href="realisations.html" class="hover:text-brand-red">Réalisations</a>
+            <a href="mentions-legales.html" class="hover:text-brand-red">Mentions légales</a>
             <span>Tél : 07 60 50 11 10</span>
         </div>
     </footer>
