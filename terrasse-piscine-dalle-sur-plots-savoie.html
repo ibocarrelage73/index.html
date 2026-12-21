@@ -3,6 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-LM3N53R23R"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-LM3N53R23R');
+    </script>
     <title>Terrasse &amp; Dalle sur Plots Savoie (73) | IBO CARRELAGE</title>
     <meta name="description" content="Pose de dalles extérieures 20 mm R11 sur plots ou collées en Savoie : terrasses, balcons et plages de piscine résistantes au gel alpin. Devis 48h.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -138,6 +146,13 @@
       "email": "Ibocarrelage73@gmail.com",
       "url": "https://www.ibocarrelage.com/",
       "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "50",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
       "taxID": "95399146000015",
       "geo": {
         "@type": "GeoCoordinates",
@@ -283,6 +298,7 @@
             <p class="text-xl text-gray-300 max-w-3xl mb-10 leading-relaxed">
                 Pose de dalles grès cérame 20 mm sur plots réglables ou pose collée antidérapante (norme R11) avec découpes sur mesure à <strong class="text-white">Bassens, Chambéry, Aix-les-Bains, Annecy et dans toute la Savoie (150 km)</strong>.
             </p>
+            <div class="inline-flex items-center gap-2 bg-white/10 border border-yellow-400/40 rounded-full px-4 py-2 text-sm font-bold text-yellow-300 mb-8">★★★★★ 5,0 / 5 (50 avis Google) • Garantie décennale</div>
             <div class="flex flex-wrap gap-4">
                 <a href="/#contact" class="bg-brand-red text-white px-8 py-4 rounded-2xl font-black hover:bg-red-700 transition">DEMANDER UN DEVIS TERRASSE →</a>
                 <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20pour%20une%20terrasse%20/%20dalle%20sur%20plots." target="_blank" rel="noopener noreferrer" class="bg-white/10 border border-white/25 text-white px-8 py-4 rounded-2xl font-bold hover:bg-white/20 transition">ENVOYER LES PHOTOS SUR WHATSAPP</a>
@@ -345,7 +361,7 @@
                     <p class="text-sm text-gray-600 leading-relaxed">Oui. Nous réalisons des plages de piscine et terrasses avec dalles R11 antidérapantes, découpes arrondies sur mesure et pose sur plots ou collée selon le support, à Chambéry, autour des lacs du Bourget et d'Annecy et en station.</p>
                 </div>
             </div>
-            <p class="text-sm text-gray-600 mt-8">Voir aussi : <a href="carreleur-aix-les-bains.html" class="text-brand-red font-bold hover:underline">nos interventions à Aix-les-Bains</a> et <a href="index.html#contact" class="text-brand-red font-bold hover:underline">demander un devis gratuit</a>.</p>
+            <p class="text-sm text-gray-600 mt-8">Voir aussi : <a href="prix-pose-carrelage-chambery.html" class="text-brand-red font-bold hover:underline">nos prix de pose indicatifs</a>, <a href="chape-liquide-mousse-projetee-savoie.html" class="text-brand-red font-bold hover:underline">la chape liquide</a>, <a href="carreleur-bassens.html" class="text-brand-red font-bold hover:underline">nos interventions à Bassens (73000)</a>, <a href="carreleur-aix-les-bains.html" class="text-brand-red font-bold hover:underline">nos interventions à Aix-les-Bains</a> et <a href="index.html#contact" class="text-brand-red font-bold hover:underline">demander un devis gratuit</a>.</p>
         </div>
     </section>
 
@@ -366,5 +382,24 @@
         <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20terrasse." target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-2 py-4 text-[#25D366]">WHATSAPP DEVIS</a>
     </div>
 
+
+    <script>
+    // IBO CARRELAGE — suivi des conversions (s'active automatiquement des que GA4 est installe ; sans effet sinon)
+    (function () {
+      function iboEvent(name, params) { if (typeof gtag === 'function') { gtag('event', name, params || {}); } }
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest ? e.target.closest('a') : null;
+        if (!a) return;
+        var h = a.getAttribute('href') || '';
+        if (h.indexOf('wa.me') > -1 || h.indexOf('api.whatsapp') > -1) { iboEvent('whatsapp_click', { link_url: h }); }
+        else if (h.indexOf('tel:') === 0) { iboEvent('phone_click', { link_url: h }); }
+        else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
+      });
+      var f = document.getElementById('form-devis');
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+    })();
+    </script>
 </body>
 </html>
