@@ -280,25 +280,11 @@
 }
     </script>
 
-        <link rel="preload" as="image" href="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp">
-    <link rel="preconnect" href="https://cdn.tailwindcss.com">
-    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+        <link rel="preload" as="image" href="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" imagesrcset="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery-480w.webp 480w, photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp 765w" imagesizes="100vw">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        brand: { red: '#E03C31', dark: '#111111', gray: '#F8F9FA', border: '#E5E7EB' }
-                    },
-                    fontFamily: { sans: ['Inter', 'sans-serif'] }
-                }
-            }
-        }
-    </script>
     <style>
         html { scroll-behavior: smooth; }
         body { font-family: 'Inter', sans-serif; }
@@ -346,6 +332,7 @@
                 <a href="index.html" class="hover:text-brand-red transition">← ACCUEIL</a>
                 <a href="#communes" class="text-brand-red">GRAND CHAMBÉRY</a>
                 <a href="#prestations-locales" class="hover:text-brand-red transition">SAVOIR-FAIRE</a>
+                <a href="realisations.html" class="hover:text-brand-red transition">RÉALISATIONS</a>
                 <a href="#guides" class="hover:text-brand-red transition">GUIDES 2026–2027</a>
                 <a href="#faq" class="hover:text-brand-red transition">FAQ</a>
                 <a href="index.html#contact" class="hover:text-brand-red transition">DEVIS</a>
@@ -356,13 +343,13 @@
             </a>
         </nav>
         <div class="lg:hidden border-t border-gray-100 bg-white/95">
-            <div class="ibo-mobile-nav flex items-center gap-1 overflow-x-auto px-4 py-2 text-[11px] font-extrabold uppercase tracking-wide text-gray-700 whitespace-nowrap"><a href="index.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Accueil</a><a href="index.html#prestations" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prestations</a><a href="index.html#realisations" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Réalisations</a><a href="index.html#avis" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Avis</a><a href="prix-pose-carrelage-chambery.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prix</a><a href="index.html#contact" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Devis</a></div>
+            <div class="ibo-mobile-nav flex items-center gap-1 overflow-x-auto px-4 py-2 text-[11px] font-extrabold uppercase tracking-wide text-gray-700 whitespace-nowrap"><a href="index.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Accueil</a><a href="index.html#prestations" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prestations</a><a href="realisations.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Réalisations</a><a href="index.html#avis" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Avis</a><a href="prix-pose-carrelage-chambery.html" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Prix</a><a href="index.html#contact" class="px-3 py-1.5 rounded-full hover:bg-red-50 hover:text-brand-red transition">Devis</a></div>
         </div>
     </header>
 
     <!-- HERO SECTION -->
     <section class="relative pt-40 pb-24 bg-[#0D0D0D] text-white overflow-hidden">
-        <img width="765" height="1024" src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" alt="" aria-hidden="true" loading="eager" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover opacity-55">
+        <img width="765" height="1024" src="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp" srcset="photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery-480w.webp 480w, photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp 765w" sizes="100vw" alt="" aria-hidden="true" loading="eager" fetchpriority="high" class="absolute inset-0 w-full h-full object-cover opacity-55">
         <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-[#0D0D0D]"></div>
         <div class="max-w-7xl mx-auto px-6 relative z-10">
             <nav aria-label="Fil d'Ariane" class="text-xs text-gray-400 mb-6 flex items-center gap-2 font-semibold">
@@ -583,7 +570,7 @@
                 <article id="guide-joints" class="rounded-3xl bg-brand-gray border border-gray-200 overflow-hidden shadow-sm">
                     <div class="grid md:grid-cols-12">
                         <div class="md:col-span-4 relative min-h-[240px]">
-                            <img width="765" height="1024" src="photos/douche-caniveau-niche-coupe-45-gres-cerame-chambery.webp" loading="lazy" decoding="async" alt="Douche à l'italienne et joints fins soignés en grès cérame à Chambéry par IBO CARRELAGE" class="w-full h-full object-cover">
+                            <img width="765" height="1024" src="photos/douche-caniveau-niche-coupe-45-gres-cerame-chambery.webp" srcset="photos/douche-caniveau-niche-coupe-45-gres-cerame-chambery-480w.webp 480w, photos/douche-caniveau-niche-coupe-45-gres-cerame-chambery.webp 765w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Douche à l'italienne et joints fins soignés en grès cérame à Chambéry par IBO CARRELAGE" class="w-full h-full object-cover">
                             <span class="absolute top-4 left-4 bg-[#111111]/90 text-white text-[11px] font-black uppercase tracking-widest px-3 py-1.5 rounded-full">GUIDE 01 • ENTRETIEN</span>
                         </div>
                         <div class="md:col-span-8 p-7 sm:p-10 space-y-4">
@@ -618,7 +605,7 @@
                 <article id="guide-ancien-carrelage" class="rounded-3xl bg-brand-gray border border-gray-200 overflow-hidden shadow-sm">
                     <div class="grid md:grid-cols-12">
                         <div class="md:col-span-4 relative min-h-[240px]">
-                            <img width="1067" height="1422" src="photos/apres-renovation-salle-de-bain-grand-format-ibo-carrelage-savoie.webp" loading="lazy" decoding="async" alt="Rénovation de salle de bain effet marbre par IBO CARRELAGE en Savoie" class="w-full h-full object-cover">
+                            <img width="1067" height="1422" src="photos/apres-renovation-salle-de-bain-grand-format-ibo-carrelage-savoie.webp" srcset="photos/apres-renovation-salle-de-bain-grand-format-ibo-carrelage-savoie-480w.webp 480w, photos/apres-renovation-salle-de-bain-grand-format-ibo-carrelage-savoie-800w.webp 800w, photos/apres-renovation-salle-de-bain-grand-format-ibo-carrelage-savoie.webp 1067w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Rénovation de salle de bain effet marbre par IBO CARRELAGE en Savoie" class="w-full h-full object-cover">
                             <span class="absolute top-4 left-4 bg-[#111111]/90 text-white text-[11px] font-black uppercase tracking-widest px-3 py-1.5 rounded-full">GUIDE 02 • RÉNOVATION</span>
                         </div>
                         <div class="md:col-span-8 p-7 sm:p-10 space-y-4">
@@ -646,7 +633,7 @@
                                 </div>
                             </div>
                             <div class="pt-2 flex flex-wrap items-center gap-4 text-xs font-black">
-                                <a href="index.html#realisations" class="text-brand-red hover:underline">Voir nos transformations Avant / Après →</a>
+                                <a href="realisations.html" class="text-brand-red hover:underline">Voir nos transformations Avant / Après →</a>
                                 <a href="index.html#contact" class="text-brand-dark hover:underline">Planifier une visite technique à Chambéry →</a>
                             </div>
                         </div>
@@ -657,7 +644,7 @@
                 <article id="guide-terrasse-r11" class="rounded-3xl bg-brand-gray border border-gray-200 overflow-hidden shadow-sm">
                     <div class="grid md:grid-cols-12">
                         <div class="md:col-span-4 relative min-h-[240px]">
-                            <img width="1600" height="747" src="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp" loading="lazy" decoding="async" alt="Terrasse extérieure en grès cérame R11 avec découpe arrondie réalisée en Savoie par IBO CARRELAGE" class="w-full h-full object-cover">
+                            <img width="1600" height="747" src="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp" srcset="photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie-480w.webp 480w, photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie-800w.webp 800w, photos/apres-carrelage-terrasse-decoupe-arrondie-ibo-carrelage-savoie.webp 1600w" sizes="(max-width: 767px) 100vw, 50vw" loading="lazy" decoding="async" alt="Terrasse extérieure en grès cérame R11 avec découpe arrondie réalisée en Savoie par IBO CARRELAGE" class="w-full h-full object-cover">
                             <span class="absolute top-4 left-4 bg-[#111111]/90 text-white text-[11px] font-black uppercase tracking-widest px-3 py-1.5 rounded-full">GUIDE 03 • EXTÉRIEUR 73</span>
                         </div>
                         <div class="md:col-span-8 p-7 sm:p-10 space-y-4">
@@ -808,7 +795,8 @@
                         <li><a href="#guide-joints" class="hover:text-brand-red transition">• Rénover des joints noircis</a></li>
                         <li><a href="#guide-ancien-carrelage" class="hover:text-brand-red transition">• Carrelage sur ancien carrelage</a></li>
                         <li><a href="#guide-terrasse-r11" class="hover:text-brand-red transition">• Terrasse R11 &amp; dalle sur plots</a></li>
-                        <li><a href="carrelage-grand-format-coupe-45-chambery.html" class="hover:text-brand-red transition">• Grand Format &amp; Coupe 45°</a></li>
+                        <li><a href="carrelage-grand-format-coupe-45-chambery.html" class="hover:text-brand-red transition">• Grand Format &amp; Coupe 45°</a>
+                <a href="realisations.html" class="hover:text-brand-red transition">• Réalisations — Photos de chantiers</a></li>
                         <li><a href="chape-liquide-mousse-projetee-savoie.html" class="hover:text-brand-red transition">• Chape Liquide &amp; Mousse Projetée</a></li>
                     </ul>
                 </div>
@@ -827,7 +815,7 @@
             <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
                 <div>© 2026 IBO CARRELAGE — 243 Rue de Gonrat, 73000 Bassens - Chambéry • SIRET : 953 991 460 00015 • Tous droits réservés.</div>
                 <div class="flex items-center gap-4">
-                    <button type="button" onclick="document.getElementById('modal-mentions').classList.remove('hidden')" class="hover:text-white transition underline cursor-pointer">Mentions légales</button>
+                    <a href="mentions-legales.html" class="hover:text-white transition underline">Mentions légales</a>
                     <span class="w-1.5 h-1.5 rounded-full bg-brand-red"></span>
                     <span>Garantie Décennale</span>
                 </div>
@@ -848,21 +836,6 @@
     </div>
 
     <!-- MENTIONS LÉGALES -->
-    <div id="modal-mentions" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-        <div class="bg-white text-brand-dark max-w-lg w-full rounded-3xl p-8 relative shadow-2xl">
-            <button type="button" onclick="document.getElementById('modal-mentions').classList.add('hidden')" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gray-100 hover:bg-brand-red hover:text-white font-black flex items-center justify-center cursor-pointer">✕</button>
-            <span class="text-brand-red font-black text-xs uppercase tracking-widest">INFORMATIONS LÉGALES</span>
-            <h3 class="text-2xl font-black mt-1 mb-4">Mentions Légales</h3>
-            <div class="space-y-3 text-xs text-gray-600 leading-relaxed">
-                <p><strong>Enseigne commerciale :</strong> IBO CARRELAGE</p>
-                <p><strong>Dirigeant / Artisan :</strong> Ibrahim GUNES (CAP Carreleur — Lycée du Nivolet)</p>
-                <p><strong>SIRET actuel :</strong> 953 991 460 00015 (Entreprise en cours de passage en société EURL à compter du 1er janvier 2027 — continuité intégrale de l'activité et des garanties).</p>
-                <p><strong>Adresse du siège :</strong> 243 Rue de Gonrat, 73000 Bassens - Chambéry (Savoie, France)</p>
-                <p><strong>Contact :</strong> 07 60 50 11 10 • Ibocarrelage73@gmail.com</p>
-                <p><strong>Assurance professionnelle :</strong> Responsabilité Civile Professionnelle et Garantie Décennale obligatoires actives (attestation jointe sur demande à chaque devis).</p>
-            </div>
-        </div>
-    </div>
 
 
     <script>
