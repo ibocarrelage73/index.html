@@ -40,5 +40,11 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/avis",
+      "destination": "/avis.html"
+    }
   ]
 }
