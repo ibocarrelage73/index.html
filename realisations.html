@@ -8,6 +8,7 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
       gtag('js', new Date());
       gtag('config', 'G-LM3N53R23R');
     </script>
@@ -78,7 +79,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
+        "addressLocality": "Bassens",
         "postalCode": "73000",
         "addressRegion": "Savoie",
         "addressCountry": "FR"
@@ -840,7 +841,7 @@
         <div class="max-w-6xl mx-auto px-6">
             <h2 class="text-3xl md:text-4xl font-black text-brand-dark tracking-tight mb-6">Le travail d'un artisan, en images</h2>
             <p class="text-gray-600 leading-relaxed mb-6">Cette galerie rassemble des photos prises sur nos propres chantiers en Savoie : douches à l'italienne avec caniveau linéaire et niches encastrées, salles de bain en grand format effet pierre, terrazzo, zellige vert, mosaïque turquoise et décors floraux ou tropicaux, balnéos encastrés carrelés, marbre Calacatta, escaliers tournants aux marches balancées, sols imitation bois et marbres noir ou floral, sept comparaisons avant / après à faire glisser, terrasses en travertin et dalles sur plots, chapes liquides sur plancher chauffant et isolation par mousse projetée. Vous y verrez aussi l'envers du décor, comme l'étanchéité SPEC/SEL appliquée sous le carrelage des zones humides : c'est ce travail invisible, réalisé dans les règles du DTU 52.2, qui garantit la durabilité de votre salle de bain.</p>
-            <p class="text-gray-600 leading-relaxed mb-10">Notre signature : les finitions en onglet poli à 45°, en onglet 45° ou profilé inox plastique, sur les niches, les encadrements de fenêtre et les angles. Artisan diplômé CAP Carreleur, plus de 10 ans d'expérience, garantie décennale active et 5,0/5 sur plus de 50 avis Google : chaque chantier présenté ici a été réalisé par nos soins, de la préparation du support aux joints de finition. Parcourez les catégories ci-dessous, touchez une photo pour l'agrandir, et imaginez votre projet : le vôtre pourrait être le prochain.</p>
+            <p class="text-gray-600 leading-relaxed mb-10">Notre signature : les finitions en onglet poli à 45° ou profilé inox de qualité, au choix selon le rendu et le budget, sur les niches, les encadrements de fenêtre et les angles. Artisan diplômé CAP Carreleur, plus de 10 ans d'expérience, garantie décennale active et 5,0/5 sur plus de 50 avis Google : chaque chantier présenté ici a été réalisé par nos soins, de la préparation du support aux joints de finition. Parcourez les catégories ci-dessous, touchez une photo pour l'agrandir, et imaginez votre projet : le vôtre pourrait être le prochain.</p>
 
             <div class="ibo-filterbar mb-4" role="group" aria-label="Filtrer les réalisations par catégorie">
                 <button type="button" class="ibo-filter is-active" data-filter="tous">Tous</button>
@@ -1658,9 +1659,6 @@
             e.preventDefault();
             var texte = encodeURIComponent(recupererDonneesFormulaire());
             window.open("https://wa.me/33760501110?text=" + texte, "_blank", "noopener,noreferrer");
-            setTimeout(function() {
-                window.location.href = "merci.html";
-            }, 400);
         }
 
         function envoyerDevisMail() {
@@ -1675,9 +1673,6 @@
             var sujet = encodeURIComponent("Demande de devis (" + profil + ") - " + lieu + " (" + surface + ")");
             var corps = encodeURIComponent(recupererDonneesFormulaire());
             window.location.href = "mailto:ibocarrelage73@gmail.com?subject=" + sujet + "&body=" + corps;
-            setTimeout(function() {
-                window.location.href = "merci.html";
-            }, 600);
         }
 
         var historiqueQuestionsClient = [];
@@ -1736,26 +1731,26 @@
                 "<p>• <strong>Salle de bain 20 m² :</strong> Réalisée en <strong>2 jours et demi</strong> finitions comprises.</p>" +
                 "<p>• <strong>Grande salle de bain 30 m² :</strong> Réalisée en <strong>3 jours</strong> (2 jours de pose + 1 jour de finitions), hors démolition lourde ou étanchéité préalable.</p>" +
                 "<p>• <strong>Villa ou Chalet complet :</strong> Organisation adaptée aux villas et chalets complets, planning confirmé au devis.</p>" +
-                "<p>• <strong>Devis gratuit :</strong> Chiffrage détaillé garanti sous <strong>24h à 48h</strong>.</p>",
+                "<p>• <strong>Devis gratuit :</strong> Réponse sous <strong>48 h ouvrées</strong> pour organiser la visite technique ; devis détaillé après visite.</p>",
 
             tarifs:
                 "<p class='font-black text-brand-dark'>💶 Tarifs &amp; Devis Gratuit sous 48h :</p>" +
                 "<p>Chaque chantier dépend du format des carreaux, de l'état du support et des finitions.</p>" +
-                "<p>• <strong>2 formules au choix :</strong> <strong>Fourniture + Pose</strong> (avec nos remises pros POINT.P / SAMSE / Décocéram / PRB) ou <strong>Pose seule</strong> de vos carreaux déjà achetés.</p>" +
+                "<p>• <strong>2 formules au choix :</strong> <strong>Fourniture + Pose</strong> (avec nos remises pros POINT.P) ou <strong>Pose seule</strong> de vos carreaux déjà achetés.</p>" +
                 "<p>• <strong>Partenaires Pros :</strong> Grille tarifaire préférentielle pour les architectes et constructeurs assurant un flux régulier.</p>",
 
             vente:
                 "<p class='font-black text-brand-dark'>🛒 Vente de Carrelage &amp; Accès Showrooms Pro :</p>" +
-                "<p>Visitez librement les showrooms de nos partenaires (<strong>POINT.P Chambéry / Albertville / Bourg-Saint-Maurice / Annecy, SAMSE, Décocéram, PRB</strong>), notez les références de votre choix (tous formats de A à Z) et <strong>nous commandons pour vous à nos tarifs professionnels</strong> avec livraison sur chantier.</p>",
+                "<p>Visitez librement les showroom <strong>POINT.P (Chambéry / Albertville / Bourg-Saint-Maurice / Annecy)</strong>, notez les références de votre choix (tous formats de A à Z) et <strong>nous commandons pour vous à nos tarifs professionnels</strong> avec livraison sur chantier.</p>",
 
             xxl45:
                 "<p class='font-black text-brand-dark'>📐 Coupes à 45°, Niches &amp; Douche Italienne :</p>" +
                 "<p>• <strong>Onglets à 45° :</strong> Façonnage manuel et polissage des arêtes sur encadrements de fenêtres, niches de douche, banquettes et bâti-supports WC pour un rendu haut de gamme en onglet 45° ou profilé inoxs plastiques.</p>" +
-                "<p>• <strong>Douche à l'italienne :</strong> Étanchéité certifiée SPEC/SEL, receveur extra-plat carrelé ou caniveau linéaire invisible.</p>",
+                "<p>• <strong>Douche à l'italienne :</strong> Étanchéité SPEC/SEL, receveur extra-plat carrelé ou caniveau linéaire invisible.</p>",
 
             chape:
                 "<p class='font-black text-brand-dark'>🔥 Chape Liquide, Ragréage Fibré &amp; Mousse Projetée :</p>" +
-                "<p>En partenariat spécialisé avec <strong>Chape Design</strong>, nous réalisons le lot complet de préparation de sol : isolation thermique et acoustique par <strong>mousse polyuréthane projetée</strong>, coulage de <strong>chape liquide fluide</strong> et <strong>ragréage fibré</strong>, idéale sur plancher chauffant hydraulique ou électrique.</p>",
+                "<p>Avec un partenaire spécialisé, nous réalisons le lot complet de préparation de sol : isolation thermique et acoustique par <strong>mousse polyuréthane projetée</strong>, coulage de <strong>chape liquide fluide</strong> et <strong>ragréage fibré</strong>, idéale sur plancher chauffant hydraulique ou électrique.</p>",
 
             terrasse:
                 "<p class='font-black text-brand-dark'>🌿 Terrasse, Piscine &amp; Dalle sur Plots :</p>" +
@@ -1764,11 +1759,11 @@
             pro:
                 "<p class='font-black text-brand-dark'>🏔️ Chalets de Prestige, Architectes &amp; Constructeurs (2027) :</p>" +
                 "<p>• <strong>Stations &amp; Villas :</strong> Intervention à Courchevel, Méribel, Megève, Val d'Isère, Tignes et Annecy avec respect strict des plannings d'intersaison, espaces spa/hammam/sauna et ski-rooms.</p>" +
-                "<p>• <strong>Évolution EURL 2027 :</strong> Passage en société <strong>EURL dès le 1er janvier 2027</strong>, organisation adaptée aux villas et chalets complets, planning confirmé au devis et réceptions sans réserve.</p>",
+                "<p>• <strong>Évolution EURL 2027 :</strong> Passage en société <strong>EURL prévu début janvier 2027</strong>, organisation adaptée aux villas et chalets complets, planning confirmé au devis et réceptions sans réserve.</p>",
 
             garantie:
                 "<p class='font-black text-brand-dark'>🛡️ Garantie Décennale &amp; Zone Grand Chambéry (150 km) :</p>" +
-                "<p>• <strong>Garantie totale :</strong> Chaque carreau posé est couvert par notre <strong>Garantie Décennale active</strong> (attestation jointe sur demande).</p>" +
+                "<p>• <strong>Garantie décennale :</strong> travaux couverts selon les conditions du contrat (attestation sur demande, jointe à la facture).</p>" +
                 "<p>• <strong>Grand Chambéry :</strong> Chambéry, Bassens, La Ravoire, Barberaz, Cognin, La Motte-Servolex, Saint-Alban-Leysse, Challes-les-Eaux, Jacob-Bellecombette, Barby, Sonnaz, Voglans — et jusqu'à <strong>150 km</strong> (Aix-les-Bains, Annecy, Albertville, Grenoble et stations de ski).</p>"
         };
 
@@ -1922,7 +1917,7 @@
       var CTA = {
         tous: ['Un projet similaire ?', "Visite technique gratuite à Chambéry et dans le Grand Chambéry, devis détaillé sous 48h, garantie décennale sur l'ensemble des travaux.", 'prix-pose-carrelage-chambery.html', 'Voir nos tarifs indicatifs'],
         sdb: ['Une salle de bain comme celle-ci ?', "Rénovation complète de salle de bain : démolition, étanchéité SPEC/SEL, carrelage sol et murs, niches à 45°. Budget indicatif et délais sur notre page dédiée.", 'renovation-salle-de-bain-chambery.html', 'Rénovation salle de bain →'],
-        douche: ['Envie d\'une douche à l\'italienne ?', "Caniveau linéaire invisible, pentes maîtrisées, niches en onglet poli à 45° et étanchéité certifiée : découvrez notre prestation douche à l'italienne à Chambéry.", 'douche-italienne-chambery.html', 'Douche à l\'italienne →'],
+        douche: ['Envie d\'une douche à l\'italienne ?', "Caniveau linéaire invisible, pentes maîtrisées, niches en onglet poli à 45° et étanchéité SPEC/SEL : découvrez notre prestation douche à l'italienne à Chambéry.", 'douche-italienne-chambery.html', 'Douche à l\'italienne →'],
         sols: ['Un sol en grand format, une chape neuve ?', "Grands formats 60×120 et 120×120, chape liquide anhydrite et mousse projetée : le sol parfait commence par une préparation parfaite.", 'carrelage-grand-format-coupe-45-chambery.html', 'Grand format & chape →'],
         escaliers: ['Un escalier en carrelage ?', "Escaliers droits et tournants habillés pièce par pièce, nez de marche assortis : chaque escalier est chiffré sur devis après visite technique gratuite.", 'prix-pose-carrelage-chambery.html', 'Voir nos tarifs indicatifs'],
         coupe45: ['Des finitions à 45° en onglet 45° ou profilé inox ?', "Onglets polis à 45° sur niches, fenêtres et angles : la finition artisanale qui distingue une pose haut de gamme. Découvrez notre savoir-faire.", 'carrelage-grand-format-coupe-45-chambery.html', 'Coupes à 45° →'],
@@ -2027,10 +2022,11 @@
         else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
       });
       var f = document.getElementById('form-devis');
-      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_click', { method: 'whatsapp' }); }); }
       var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
-      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_click', { method: 'email' }); }); }
     })();
     </script>
+    <script src="/consent.js" defer></script>
 </body>
 </html>

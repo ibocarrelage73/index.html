@@ -8,6 +8,7 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
       gtag('js', new Date());
       gtag('config', 'G-LM3N53R23R');
     </script>
@@ -75,7 +76,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
+        "addressLocality": "Bassens",
         "postalCode": "73000",
         "addressRegion": "Savoie",
         "addressCountry": "FR"
@@ -324,7 +325,7 @@
             </div>
             <h2 class="text-3xl md:text-4xl font-black text-brand-dark tracking-tight mb-6">Quel budget pour votre salle de bain ?</h2>
             <p class="text-gray-600 leading-relaxed mb-6">Notre pose de sol démarre à <strong>30 €/m² HT</strong> en formats standards et monte jusqu'à 60-80 €/m² HT pour la mosaïque, le zellige et les coupes à 45°, colle, joints et consommables inclus. La faïence murale, elle, est chiffrée <strong>sur devis après visite technique obligatoire</strong> : étanchéité SPEC/SEL, niche encastrée, habillage du bâti-support (Geberit), tablette maçonnée, éclairage LED intégré et préparation pour la paroi de douche en verre font varier le prix — un tarif au m² serait trompeur. Le budget exact de votre salle de bain est donc fixé par le devis gratuit et détaillé après visite, hors dépose éventuelle chiffrée poste par poste. Retrouvez le détail et d'autres exemples sur notre <a href="prix-pose-carrelage-chambery.html" class="text-brand-red font-bold hover:underline">page des prix de pose à Chambéry</a>.</p>
-            <p class="text-gray-600 leading-relaxed">Envie d'une douche de plain-pied dans votre nouvelle salle de bain ? Voir notre page <a href="douche-italienne-chambery.html" class="text-brand-red font-bold hover:underline">douche à l'italienne à Chambéry</a> : caniveau linéaire, niches et étanchéité certifiée.</p>
+            <p class="text-gray-600 leading-relaxed">Envie d'une douche de plain-pied dans votre nouvelle salle de bain ? Voir notre page <a href="douche-italienne-chambery.html" class="text-brand-red font-bold hover:underline">douche à l'italienne à Chambéry</a> : caniveau linéaire, niches et étanchéité SPEC/SEL.</p>
         </div>
     </section>
 
@@ -398,10 +399,11 @@
         else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
       });
       var f = document.getElementById('form-devis');
-      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_click', { method: 'whatsapp' }); }); }
       var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
-      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_click', { method: 'email' }); }); }
     })();
     </script>
+    <script src="/consent.js" defer></script>
 </body>
 </html>

@@ -8,11 +8,12 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
       gtag('js', new Date());
       gtag('config', 'G-LM3N53R23R');
     </script>
     <title>Carreleur Aix-les-Bains (73) — Pose dès 30 €/m² HT | IBO CARRELAGE</title>
-    <meta name="description" content="Carreleur à Aix-les-Bains et autour du Lac du Bourget : pose au sol dès 30 €/m² HT, douche italienne, rénovation de salle de bain et terrasses. 5,0/5 (+50 avis Google), devis gratuit sous 48 h après visite technique.">
+    <meta name="description" content="Carreleur à Aix-les-Bains : pose dès 30 €/m² HT, douche italienne, salle de bain, terrasses. 5,0/5 (+50 avis), devis sous 48 h après visite.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Ibrahim Gunes - IBO CARRELAGE">
     <meta name="geo.region" content="FR-73">
@@ -27,7 +28,7 @@
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="IBO CARRELAGE">
     <meta property="og:title" content="Carreleur Aix-les-Bains (73) — Pose dès 30 €/m² HT | IBO CARRELAGE">
-    <meta property="og:description" content="Carreleur à Aix-les-Bains et autour du Lac du Bourget : pose au sol dès 30 €/m² HT, douche italienne, rénovation de salle de bain et terrasses. 5,0/5 (+50 avis Google), devis gratuit sous 48 h après visite technique.">
+    <meta property="og:description" content="Carreleur à Aix-les-Bains : pose dès 30 €/m² HT, douche italienne, salle de bain, terrasses. 5,0/5 (+50 avis), devis sous 48 h après visite.">
     <meta property="og:url" content="https://www.ibocarrelage.com/carreleur-aix-les-bains.html">
     <meta property="og:image" content="https://www.ibocarrelage.com/photos/salle-de-bain-coupe-45-fenetre-banquette-terrazzo-chambery.webp">
 
@@ -73,7 +74,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
+        "addressLocality": "Bassens",
         "postalCode": "73000",
         "addressRegion": "Savoie",
         "addressCountry": "FR"
@@ -272,7 +273,7 @@
     </script>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Carreleur Aix-les-Bains (73) — Pose dès 30 €/m² HT | IBO CARRELAGE">
-<meta name="twitter:description" content="Carreleur à Aix-les-Bains et autour du Lac du Bourget : pose au sol dès 30 €/m² HT, douche italienne, rénovation de salle de bain et terrasses. 5,0/5 (+50 avis Google), devis gratuit sous 48 h après visite technique.">
+<meta name="twitter:description" content="Carreleur à Aix-les-Bains : pose dès 30 €/m² HT, douche italienne, salle de bain, terrasses. 5,0/5 (+50 avis), devis sous 48 h après visite.">
 </head>
 <body class="bg-white text-brand-dark antialiased pb-20 md:pb-0">
 
@@ -342,7 +343,7 @@
                     <div class="text-brand-red font-black text-xs uppercase tracking-widest mb-2">FOURNITURE + POSE TARIF PRO</div>
                     <h2 class="text-xl font-black mb-3">Accès Showrooms Savoie</h2>
                     <p class="text-sm text-gray-600 leading-relaxed">
-                        Choisissez vos carreaux chez POINT.P, SAMSE ou Décocéram et bénéficiez de nos remises artisan avec livraison directe sur votre chantier d'Aix-les-Bains.
+                        Choisissez vos carreaux chez POINT.P et bénéficiez de nos remises artisan avec livraison directe sur votre chantier d'Aix-les-Bains.
                     </p>
                 </div>
             </div>
@@ -535,10 +536,11 @@
         else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
       });
       var f = document.getElementById('form-devis');
-      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_click', { method: 'whatsapp' }); }); }
       var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
-      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_click', { method: 'email' }); }); }
     })();
     </script>
+    <script src="/consent.js" defer></script>
 </body>
 </html>

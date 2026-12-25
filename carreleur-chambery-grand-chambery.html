@@ -8,6 +8,7 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
       gtag('js', new Date());
       gtag('config', 'G-LM3N53R23R');
     </script>
@@ -102,7 +103,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
+        "addressLocality": "Bassens",
         "postalCode": "73000",
         "addressRegion": "Savoie",
         "addressCountry": "FR"
@@ -478,7 +479,7 @@
                 <div class="p-6 rounded-2xl bg-brand-gray border border-gray-200 hover:border-brand-red/40 transition">
                     <span class="text-[11px] font-black uppercase tracking-wider text-gray-500">73230</span>
                     <h3 class="text-lg font-black text-brand-dark mt-1 mb-2">Barby</h3>
-                    <p class="text-xs text-gray-600 leading-relaxed">Pose de carrelage sol et mur tous formats, fourniture et pose à tarifs professionnels partenaires (POINT.P, SAMSE, Décocéram, PRB).</p>
+                    <p class="text-xs text-gray-600 leading-relaxed">Pose de carrelage sol et mur tous formats, fourniture et pose à tarifs professionnels (POINT.P).</p>
                 </div>
 
                 <div class="p-6 rounded-2xl bg-brand-gray border border-gray-200 hover:border-brand-red/40 transition">
@@ -504,12 +505,12 @@
                     <span class="text-brand-red font-bold text-xs uppercase tracking-widest px-3 py-1 bg-red-50 rounded-full border border-red-100 inline-block mb-3">TOUS FORMATS &amp; TRANSPARENCE</span>
                     <h2 class="text-3xl sm:text-4xl font-black text-brand-dark tracking-tight mb-4">Pourquoi les Chambériens Choisissent IBO CARRELAGE</h2>
                     <p class="text-sm text-gray-600 leading-relaxed mb-6">
-                        De la salle de bain d'appartement à la villa complète, vous bénéficiez d'un interlocuteur unique diplômé (<strong>CAP Carreleur, Lycée du Nivolet</strong>), d'un devis détaillé poste par poste (préparation des supports, coupes à 45°, matériaux) et de nos remises pros chez <strong>POINT.P Chambéry, SAMSE, Décocéram et PRB</strong>.
+                        De la salle de bain d'appartement à la villa complète, vous bénéficiez d'un interlocuteur unique diplômé (<strong>CAP Carreleur, Lycée du Nivolet</strong>), d'un devis détaillé poste par poste (préparation des supports, coupes à 45°, matériaux) et de nos remises pros chez <strong>POINT.P Chambéry</strong>.
                     </p>
                     <ul class="space-y-2.5 text-sm font-semibold text-brand-dark">
-                        <li class="flex items-center gap-2"><span class="text-brand-red font-black">✔</span> 5,0 / 5 sur Google (plus de 50 avis vérifiés, 100 % authentiques)</li>
+                        <li class="flex items-center gap-2"><span class="text-brand-red font-black">✔</span> 5,0 / 5 sur Google (plus de 50 avis vérifiés, publiés sur Google)</li>
                         <li class="flex items-center gap-2"><span class="text-brand-red font-black">✔</span> Salle de bain 20 m² en 2,5 jours (30 m² en 3 jours, hors démolition lourde)</li>
-                        <li class="flex items-center gap-2"><span class="text-brand-red font-black">✔</span> Colles &amp; étanchéité pro : Cermix, PRB, Weber, Mapei, Schlüter</li>
+                        <li class="flex items-center gap-2"><span class="text-brand-red font-black">✔</span> Colle et joint Cermix, primaire et étanchéité Weber</li>
                         <li class="flex items-center gap-2"><span class="text-brand-red font-black">✔</span> Passage en société EURL au 1er janvier 2027 (continuité des garanties)</li>
                     </ul>
                 </div>
@@ -519,7 +520,7 @@
                         <div>
                             <span class="text-[11px] font-black uppercase tracking-widest text-brand-red">SPÉCIALITÉ 01</span>
                             <h3 class="text-lg font-black text-brand-dark mt-1 mb-2">Grand Format &amp; Coupes à 45°</h3>
-                            <p class="text-xs text-gray-600 leading-relaxed">60×60 jusqu'à 120×120, onglets polis en onglet 45° ou profilé inox plastique, niches et douches italiennes à Chambéry.</p>
+                            <p class="text-xs text-gray-600 leading-relaxed">60×60 jusqu'à 120×120, onglets polis à 45° ou profilé inox de qualité, au choix selon le rendu et le budget, niches et douches italiennes à Chambéry.</p>
                         </div>
                         <span class="text-xs font-black text-brand-red mt-4 inline-block">Voir la page dédiée →</span>
                     </a>
@@ -528,7 +529,7 @@
                         <div>
                             <span class="text-[11px] font-black uppercase tracking-widest text-brand-red">SPÉCIALITÉ 02</span>
                             <h3 class="text-lg font-black text-brand-dark mt-1 mb-2">Chape Liquide &amp; Mousse Projetée</h3>
-                            <p class="text-xs text-gray-600 leading-relaxed">Isolation thermique de sol et chape fluide sur plancher chauffant (partenariat Chape Design).</p>
+                            <p class="text-xs text-gray-600 leading-relaxed">Isolation thermique de sol et chape fluide sur plancher chauffant (avec un partenaire spécialisé).</p>
                         </div>
                         <span class="text-xs font-black text-brand-red mt-4 inline-block">Voir la page dédiée →</span>
                     </a>
@@ -855,10 +856,11 @@
         else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
       });
       var f = document.getElementById('form-devis');
-      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_click', { method: 'whatsapp' }); }); }
       var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
-      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_click', { method: 'email' }); }); }
     })();
     </script>
+    <script src="/consent.js" defer></script>
 </body>
 </html>
