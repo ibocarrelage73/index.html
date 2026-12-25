@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /ibofac/
 
 # Moteurs de recherche IA (GEO / AI Search)
 User-agent: GPTBot

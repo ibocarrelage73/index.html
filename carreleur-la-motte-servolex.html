@@ -8,6 +8,7 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
       gtag('js', new Date());
       gtag('config', 'G-LM3N53R23R');
     </script>
@@ -62,7 +63,7 @@
         "height": 512
       },
       "telephone": "+33760501110",
-      "email": "Ibocarrelage73@gmail.com",
+      "email": "contact@ibocarrelage.com",
       "taxID": "95399146000015",
       "priceRange": "€€",
       "aggregateRating": {
@@ -75,7 +76,7 @@
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "243 Rue de Gonrat",
-        "addressLocality": "Bassens - Chambéry",
+        "addressLocality": "Bassens",
         "postalCode": "73000",
         "addressRegion": "Savoie",
         "addressCountry": "FR"
@@ -237,7 +238,7 @@
             <p class="text-gray-600 leading-relaxed mb-6">La Motte-Servolex est une commune de maisons individuelles et de zones d'activités, où les projets de construction neuve et d'extension sont fréquents. Pour ces chantiers, nous prenons en charge le lot sols complet : isolation thermique et acoustique par mousse polyuréthane projetée, coulage de chape liquide fluide sur plancher chauffant, puis pose du carrelage en grand format. Un seul interlocuteur technique, du support à la finition.</p>
             <p class="text-gray-600 leading-relaxed mb-6">Les villas motteraines se prêtent aux grandes dalles 120×120 dans les pièces de vie, aux terrasses sur plots réglables et aux plages de piscine en dalles 20 mm antidérapantes R11. Notre capacité d'organisation permet de prendre en charge des villas complètes, avec un planning confirmé au devis, avec un chiffrage sur plans sous 48h pour les constructeurs et maîtres d'œuvre.</p>
             <div class="grid md:grid-cols-3 gap-6 mb-12">
-                <div class="p-8 rounded-3xl bg-brand-gray border border-gray-200"><div class="text-brand-red font-black text-xs uppercase tracking-widest mb-2">LOT COMPLET</div><h3 class="text-lg font-black text-brand-dark mb-3">Mousse + chape + carrelage</h3><p class="text-sm text-gray-600 leading-relaxed">Isolation par mousse polyuréthane projetée et chape liquide en partenariat avec Chape Design : planéité millimétrée, garantie décennale unifiée.</p></div>
+                <div class="p-8 rounded-3xl bg-brand-gray border border-gray-200"><div class="text-brand-red font-black text-xs uppercase tracking-widest mb-2">LOT COMPLET</div><h3 class="text-lg font-black text-brand-dark mb-3">Mousse + chape + carrelage</h3><p class="text-sm text-gray-600 leading-relaxed">Isolation par mousse polyuréthane projetée et chape liquide avec un partenaire spécialisé : planéité soignée, un seul interlocuteur pour coordonner les travaux.</p></div>
                 <div class="p-8 rounded-3xl bg-brand-gray border border-gray-200"><div class="text-brand-red font-black text-xs uppercase tracking-widest mb-2">GRAND FORMAT</div><h3 class="text-lg font-black text-brand-dark mb-3">Dalles 120×120</h3><p class="text-sm text-gray-600 leading-relaxed">Double encollage intégral sans vide d'air, calepinage symétrique et joints fins : le rendu architectural des villas contemporaines.</p></div>
                 <div class="p-8 rounded-3xl bg-brand-gray border border-gray-200"><div class="text-brand-red font-black text-xs uppercase tracking-widest mb-2">PISCINES</div><h3 class="text-lg font-black text-brand-dark mb-3">Plages R11 antidérapantes</h3><p class="text-sm text-gray-600 leading-relaxed">Dalles 20 mm ingélives sur plots ou collées, découpes arrondies et margelles : des abords de piscine sûrs et élégants.</p></div>
             </div>
@@ -291,7 +292,7 @@
 
     <footer class="bg-[#0A0A0A] text-white py-12 text-center text-xs text-gray-400 border-t border-gray-800">
         <p class="font-bold text-white mb-2">IBO CARRELAGE — Carreleur Chambéry &amp; Grand Chambéry (73) • 5,0/5 (+50 avis Google) • Garantie Décennale Active</p>
-        <p class="mb-3">© 2026 IBO CARRELAGE — 243 Rue de Gonrat, 73000 Bassens - Chambéry • SIRET : 953 991 460 00015 • Ibocarrelage73@gmail.com</p>
+        <p class="mb-3">© 2026 IBO CARRELAGE — 243 Rue de Gonrat, 73000 Bassens - Chambéry • SIRET : 953 991 460 00015 • contact@ibocarrelage.com</p>
         <div class="flex flex-wrap justify-center gap-6 font-bold text-white mt-3">
             <a href="/" class="text-brand-red underline">Accueil</a>
             <a href="prix-pose-carrelage-chambery.html" class="hover:text-brand-red">Prix Pose Carrelage</a>
@@ -306,6 +307,7 @@
             <a href="mentions-legales.html" class="hover:text-brand-red">Mentions légales</a>
             <span>Tél : 07 60 50 11 10</span>
         </div>
+    <p class="mt-2"><a href="mailto:contact@ibocarrelage.com" class="text-white font-bold hover:text-brand-red">contact@ibocarrelage.com</a></p>
     </footer>
     <div class="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#111111]/95 backdrop-blur-md border-t border-white/15 grid grid-cols-2 text-xs font-black">
         <a href="tel:+33760501110" class="flex items-center justify-center gap-2 py-4 text-white border-r border-white/10">APPELER</a>
@@ -325,10 +327,11 @@
         else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
       });
       var f = document.getElementById('form-devis');
-      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_click', { method: 'whatsapp' }); }); }
       var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
-      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_submit', { method: 'email' }); }); }
+      if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_click', { method: 'email' }); }); }
     })();
     </script>
+    <script src="/consent.js" defer></script>
 </body>
 </html>

@@ -8,6 +8,7 @@
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
       gtag('js', new Date());
       gtag('config', 'G-LM3N53R23R');
     </script>
@@ -117,7 +118,7 @@
 
             <div>
                 <h2 class="text-2xl font-black text-brand-dark mb-3">Assurance professionnelle</h2>
-                <p>IBO CARRELAGE est titulaire d'une <strong>assurance de responsabilité civile professionnelle</strong> et d'une <strong>garantie décennale</strong> couvrant ses activités de carrelage, faïence, chape liquide et étanchéité sur le territoire français métropolitain. Le nom de l'assureur, le numéro de police et l'attestation d'assurance sont fournis avec chaque devis et sur simple demande.</p>
+                <p>IBO CARRELAGE est titulaire d'une <strong>assurance de responsabilité civile professionnelle</strong> et d'une <strong>garantie décennale</strong> couvrant ses activités de carrelage, faïence, chape liquide et étanchéité sur le territoire français métropolitain. Le nom de l'assureur, le numéro de police et l'attestation d'assurance sont fournis sur simple demande et joints à la facture.</p>
             </div>
 
             <div>
@@ -184,9 +185,11 @@
       }, true);
       document.addEventListener('submit', function (e) {
         var f = e.target;
-        if (f && (f.id === 'form-devis' || (f.getAttribute && (f.getAttribute('action') || '').indexOf('wa.me') !== -1))) fire('devis_submit');
+        if (f && (f.id === 'form-devis' || (f.getAttribute && (f.getAttribute('action') || '').indexOf('wa.me') !== -1))) fire('devis_click');
       }, true);
     })();
     </script>
+    <script src="/consent.js" defer></script>
+<div id="cookies"><h2 class="text-2xl font-black text-brand-dark mb-3">Cookies et mesure d'audience</h2><p>Ce site utilise Google Analytics (GA4) uniquement après votre accord via le bandeau cookies. Sans accord, aucun cookie de mesure d'audience n'est déposé (consentement refusé par défaut). Vous pouvez changer d'avis à tout moment en effaçant les données du site dans votre navigateur ; le bandeau réapparaîtra.</p></div>
 </body>
 </html>
