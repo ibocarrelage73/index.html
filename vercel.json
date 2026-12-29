@@ -41,7 +41,7 @@
       ]
     }
   ],
-  "rewrites": [
+  "redirects": [{ "source": "/chape-liquide.html", "destination": "/chape-liquide-mousse-projetee-savoie.html", "permanent": true }, { "source": "/chape-liquide", "destination": "/chape-liquide-mousse-projetee-savoie.html", "permanent": true }], "rewrites": [
     {
       "source": "/avis",
       "destination": "/avis.html"
