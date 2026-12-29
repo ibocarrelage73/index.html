@@ -13,7 +13,7 @@
       gtag('config', 'G-LM3N53R23R');
     </script>
     <title>Réalisations carrelage à Chambéry | IBO CARRELAGE</title>
-    <meta name="description" content="Photos de nos chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, coupes à 45°, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.">
+    <meta name="description" content="Photos de chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Ibrahim Gunes - IBO CARRELAGE">
     <meta name="geo.region" content="FR-73">
@@ -27,12 +27,12 @@
     <meta property="og:locale" content="fr_FR">
     <meta property="og:site_name" content="IBO CARRELAGE">
     <meta property="og:title" content="Réalisations carrelage à Chambéry | IBO CARRELAGE">
-    <meta property="og:description" content="Photos de nos chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, coupes à 45°, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.">
+    <meta property="og:description" content="Photos de chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.">
     <meta property="og:url" content="https://www.ibocarrelage.com/realisations.html">
     <meta property="og:image" content="https://www.ibocarrelage.com/photos/douche-caniveau-niche-coupe-45-gres-cerame-chambery.webp">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Réalisations carrelage à Chambéry | IBO CARRELAGE">
-    <meta name="twitter:description" content="Photos de nos chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, coupes à 45°, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.">
+    <meta name="twitter:description" content="Photos de chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.">
     <meta name="twitter:image" content="https://www.ibocarrelage.com/photos/douche-caniveau-niche-coupe-45-gres-cerame-chambery.webp">
     <script type="application/ld+json">
 {
@@ -165,7 +165,7 @@
       "@type": "ImageGallery",
       "@id": "https://www.ibocarrelage.com/realisations.html#gallery",
       "name": "Réalisations IBO CARRELAGE — chantiers de carrelage à Chambéry et en Savoie",
-      "description": "Photos de nos chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, coupes à 45°, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.",
+      "description": "Photos de chantiers à Chambéry et en Savoie : salles de bain, douches italiennes, terrasses et chapes. Artisan CAP, garantie décennale, 5,0/5.",
       "associatedMedia": [
         {
           "@type": "ImageObject",
@@ -1673,7 +1673,7 @@
                 "Description du projet :\n" + msg;
         }
 
-        function envoyerDevisWhatsApp(e) {
+        function envoyerDevisWhatsApp(e) { if (window.gtag) gtag('event', 'devis_submit', { event_category: 'lead', event_label: 'whatsapp' });
             e.preventDefault();
             var texte = encodeURIComponent(recupererDonneesFormulaire());
             window.open("https://wa.me/33760501110?text=" + texte, "_blank", "noopener,noreferrer");
@@ -1690,7 +1690,7 @@
             var surface = document.getElementById('surface').value;
             var sujet = encodeURIComponent("Demande de devis (" + profil + ") - " + lieu + " (" + surface + ")");
             var corps = encodeURIComponent(recupererDonneesFormulaire());
-            window.location.href = "mailto:ibocarrelage73@gmail.com?subject=" + sujet + "&body=" + corps;
+            if (window.gtag) gtag('event', 'devis_submit', { event_category: 'lead', event_label: 'whatsapp' }); window.open("https://wa.me/33760501110?text=" + corps, "_blank", "noopener,noreferrer");
         }
 
         var historiqueQuestionsClient = [];
@@ -1943,16 +1943,16 @@
         avantapres: ['Votre avant / après commence ici', "Glissez le curseur sur nos sept comparaisons : salles de bain rénovées, sols de séjour et couloirs recarrelés, terrasse carrelée. Visite technique gratuite et devis détaillé sous 48h.", 'renovation-salle-de-bain-chambery.html', 'Rénovation salle de bain →']
       };
       function visibleItems() { return items.filter(function (it) { return !it.hidden; }); }
-      function applyFilter(key) {
+      var limit = 24; var currentKey = 'tous'; var moreWrap = document.createElement('div'); moreWrap.style.cssText = 'text-align:center;margin:28px 0 8px'; var moreBtn = document.createElement('button'); moreBtn.type = 'button'; moreBtn.id = 'ibo-load-more'; moreBtn.style.cssText = 'background:#111827;color:#fff;font-weight:800;padding:14px 28px;border-radius:12px;border:0;cursor:pointer;font-size:15px'; moreWrap.appendChild(moreBtn); var galleryEl = document.getElementById('ibo-gallery'); if (galleryEl && galleryEl.parentNode) galleryEl.parentNode.insertBefore(moreWrap, emptyEl); moreBtn.addEventListener('click', function () { limit += 24; applyFilter(currentKey); if (window.gtag) gtag('event', 'galerie_load_more', { event_category: 'engagement' }); }); function applyFilter(key) { currentKey = key;
         filters.forEach(function (b) { b.classList.toggle('is-active', b.getAttribute('data-filter') === key); });
         var n = 0;
         items.forEach(function (it) {
           var cats = (it.getAttribute('data-cats') || '').split(' ');
           var show = key === 'tous' || cats.indexOf(key) > -1;
-          it.hidden = !show;
+          it.hidden = !(show && n < limit); var img = it.querySelector('img'); if (img && !it.hidden) { img.loading = 'lazy'; img.decoding = 'async'; }
           if (show) n++;
         });
-        countEl.textContent = n + (n > 1 ? ' photos' : ' photo');
+        countEl.textContent = Math.min(n, limit) + ' / ' + n + ' photos'; moreBtn.textContent = 'Charger plus de photos (' + Math.max(n - limit, 0) + ' restantes)'; moreWrap.style.display = n > limit ? '' : 'none';
         emptyEl.classList.toggle('is-visible', n === 0);
         if (n === 0) {
           var EMPTY = {
@@ -1969,7 +1969,7 @@
         ctaTitle.textContent = c[0]; ctaText.textContent = c[1];
         ctaLink.setAttribute('href', c[2]); ctaLink.textContent = c[3];
       }
-      filters.forEach(function (b) { b.addEventListener('click', function () { applyFilter(b.getAttribute('data-filter')); }); });
+      filters.forEach(function (b) { b.addEventListener('click', function () { limit = 24; applyFilter(b.getAttribute('data-filter')); }); });
       applyFilter('tous');
 
       var lb = document.getElementById('ibo-lightbox');
@@ -2040,8 +2040,8 @@
         else if (h.indexOf('#contact') > -1) { iboEvent('devis_cta_click', { link_url: h }); }
       });
       var f = document.getElementById('form-devis');
-      if (f) { f.addEventListener('submit', function () { iboEvent('devis_click', { method: 'whatsapp' }); }); }
-      var mailBtn = document.querySelector('[onclick*="envoyerDevisMail"]');
+      if (f) { f.addEventListener('submit', function () { iboEvent('devis_submit', { method: 'whatsapp' }); }); }
+      var mailBtn = null;
       if (mailBtn) { mailBtn.addEventListener('click', function () { iboEvent('devis_click', { method: 'email' }); }); }
     })();
     </script>
