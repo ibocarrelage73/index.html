@@ -2046,5 +2046,5 @@
     })();
     </script>
     <script src="/consent.js" defer></script>
-</body>
+<script>(function(){if(document.getElementById('ibo-load-more'))return;var L=24,K='tous',I=[].slice.call(document.querySelectorAll('.ibo-item')),F=document.querySelectorAll('.ibo-filter'),C=document.getElementById('ibo-count'),G=document.getElementById('ibo-gallery'),B=document.createElement('button');B.id='ibo-load-more';B.type='button';B.style.cssText='display:block;margin:28px auto;background:#111827;color:#fff;font-weight:800;padding:14px 28px;border-radius:12px;border:0;cursor:pointer';G.after(B);function A(k){K=k;var n=0;I.forEach(function(it){var s=k=='tous'||(it.dataset.cats||'').split(' ').indexOf(k)>-1;it.hidden=!(s&&n<L);if(s)n++});C.textContent=Math.min(n,L)+' / '+n+' photos';B.textContent='Charger plus de photos ('+Math.max(n-L,0)+' restantes)';B.style.display=n>L?'block':'none';F.forEach(function(b){b.classList.toggle('is-active',b.dataset.filter==k)})}B.onclick=function(){L+=24;A(K);if(window.gtag)gtag('event','galerie_load_more',{event_category:'engagement'})};F.forEach(function(b){b.onclick=function(){L=24;A(b.dataset.filter)}});A('tous');})();</script></body>
 </html>
