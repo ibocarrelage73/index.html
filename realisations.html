@@ -724,7 +724,7 @@
           "name": "Réalisez-vous aussi les escaliers en carrelage ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Oui, nous habillons les escaliers droits et tournants en carrelage ou grès cérame, marches et contremarches découpées pièce par pièce avec nez de marche assortis. Chaque escalier est chiffré sur devis après visite technique, car un escalier droit et un escalier tournant ne demandent pas le même travail."
+            "text": "Oui, nous habillons les escaliers droits et tournants en carrelage ou grès cérame, marches et contremarches découpées pièce par pièce avec nez de marche assortis. Chaque escalier est chiffré sur devis définitif, après visite technique réalisée à la suite de l'acceptation du premier jet de devis gratuit sous 48h, car un escalier droit et un escalier tournant ne demandent pas le même travail."
           }
         },
         {
@@ -732,7 +732,7 @@
           "name": "Comment obtenir un devis pour un projet similaire ?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Envoyez-nous des photos et les mesures de votre pièce par WhatsApp ou via le formulaire de devis : nous organisons une visite technique gratuite à Chambéry et dans le Grand Chambéry, puis un devis détaillé poste par poste sous 48h, sans engagement. Tous nos travaux sont couverts par la garantie décennale."
+            "text": "Envoyez-nous des photos et les mesures de votre pièce par WhatsApp ou via le formulaire de devis : nous vous envoyons un premier jet de devis gratuit sous 48h ; après votre acceptation, nous organisons la visite technique à Chambéry et dans le Grand Chambéry, puis nous établissons le devis définitif poste par poste, sans engagement. Tous nos travaux sont couverts par la garantie décennale."
           }
         }
       ]
@@ -779,22 +779,22 @@
         .ibo-ba { position:relative; border-radius:16px; overflow:hidden; aspect-ratio:4/3; background:#F3F4F6; }
         .ibo-ba img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
         .ibo-ba-before { clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0); }
-        .ibo-ba-handle { position:absolute; top:0; bottom:0; left:var(--pos,50%); width:3px; margin-left:-1.5px; background:#fff; box-shadow:0 0 0 1px rgba(0,0,0,.25); pointer-events:none; }
-        .ibo-ba-handle::after { content:"‹ ›"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:38px; height:38px; border-radius:999px; background:#E11D2E; color:#fff; font-size:15px; font-weight:900; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,.35); }
-        .ibo-ba-tag { position:absolute; top:10px; padding:4px 10px; border-radius:999px; background:rgba(17,17,17,.75); color:#fff; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.05em; pointer-events:none; }
+        .ibo-ba-handle { position:absolute; top:0; bottom:0; left:var(--pos,50%); width:3px; margin-left:-1.5px; background:#fff; box-shadow:0 0 0 1px rgba(0,0,0.25); pointer-events:none; }
+        .ibo-ba-handle::after { content:"‹ ›"; position:absolute; top:50%; left:50%; transform:translate(-50%,-50%); width:38px; height:38px; border-radius:999px; background:#E11D2E; color:#fff; font-size:15px; font-weight:900; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0.35); }
+        .ibo-ba-tag { position:absolute; top:10px; padding:4px 10px; border-radius:999px; background:rgba(17,17,17.75); color:#fff; font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:.05em; pointer-events:none; }
         .ibo-ba-tag-avant { left:10px; }
         .ibo-ba-tag-apres { right:10px; }
         .ibo-ba-range { position:absolute; inset:0; width:100%; height:100%; margin:0; opacity:0; cursor:ew-resize; -webkit-appearance:none; appearance:none; background:transparent; }
         .ibo-ba-range::-webkit-slider-thumb { -webkit-appearance:none; width:44px; height:100%; }
         .ibo-ba-range::-moz-range-thumb { width:44px; height:100%; border:0; background:transparent; }
-        .ibo-ba:focus-within .ibo-ba-handle::after { box-shadow:0 0 0 3px #111111, 0 2px 8px rgba(0,0,0,.35); }
-        .ibo-lightbox { position:fixed; inset:0; z-index:60; background:rgba(5,5,5,.94); display:none; align-items:center; justify-content:center; }
+        .ibo-ba:focus-within .ibo-ba-handle::after { box-shadow:0 0 0 3px #111111, 0 2px 8px rgba(0,0,0.35); }
+        .ibo-lightbox { position:fixed; inset:0; z-index:60; background:rgba(5,5,5.94); display:none; align-items:center; justify-content:center; }
         .ibo-lightbox.is-open { display:flex; }
         .ibo-lb-figure { max-width:min(94vw,1100px); max-height:92vh; margin:0; text-align:center; }
         .ibo-lb-figure img { max-width:100%; max-height:78vh; object-fit:contain; border-radius:12px; }
         .ibo-lb-figure figcaption { color:#E5E7EB; font-size:14px; font-weight:700; padding:14px 8px 4px; }
         .ibo-lb-count { color:#9CA3AF; font-size:12px; font-weight:700; }
-        .ibo-lb-btn { position:absolute; width:48px; height:48px; border-radius:999px; border:1px solid rgba(255,255,255,.25); background:rgba(17,17,17,.85); color:#fff; font-size:22px; font-weight:900; cursor:pointer; display:flex; align-items:center; justify-content:center; }
+        .ibo-lb-btn { position:absolute; width:48px; height:48px; border-radius:999px; border:1px solid rgba(255,255,255.25); background:rgba(17,17,17.85); color:#fff; font-size:22px; font-weight:900; cursor:pointer; display:flex; align-items:center; justify-content:center; }
         .ibo-lb-btn:hover { background:#E11D2E; }
         .ibo-lb-close { top:16px; right:16px; }
         .ibo-lb-prev { left:12px; top:50%; transform:translateY(-50%); }
@@ -831,7 +831,7 @@
             <p class="text-lg sm:text-xl text-gray-300 max-w-3xl leading-relaxed mb-8">Des chantiers réels, photographiés sur place : salles de bain, douches à l'italienne, sols en grand format, terrasses et finitions en onglet poli à 45°, réalisés par <strong>IBO CARRELAGE</strong> à Chambéry et dans tout le Grand Chambéry.</p>
             <div class="inline-flex items-center gap-2 bg-white/10 border border-yellow-400/40 rounded-full px-4 py-2 text-sm font-bold text-yellow-300 mb-8">★★★★★ 5,0 / 5 (+50 avis Google)</div>
             <div class="flex flex-wrap gap-4">
-                <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit." target="_blank" rel="noopener noreferrer" class="bg-brand-red text-white px-8 py-4 rounded-2xl font-black text-base hover:bg-red-700 transition">DEVIS GRATUIT SOUS 48H →</a>
+                <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit." target="_blank" rel="noopener noreferrer" class="bg-brand-red text-white px-8 py-4 rounded-2xl font-black text-base hover:bg-red-700 transition">PREMIER JET DE DEVIS GRATUIT SOUS 48H →</a>
                 <a href="prix-pose-carrelage-chambery.html" class="bg-white/10 border border-white/20 text-white px-8 py-4 rounded-2xl font-bold text-base hover:bg-white/20 transition">Voir nos tarifs indicatifs</a>
             </div>
         </div>
@@ -1476,14 +1476,14 @@
             </div>
 
             <div class="ibo-empty" id="ibo-empty">
-                <p class="text-lg font-black text-brand-dark mb-2" id="ibo-empty-title">Photos d'escaliers bientôt disponibles</p>
-                <p class="text-sm text-gray-600 leading-relaxed mb-6" id="ibo-empty-text">Nous habillons les escaliers droits et tournants en carrelage, marches découpées pièce par pièce. En attendant les photos de nos prochains chantiers d'escalier, demandez-nous des exemples et un devis gratuit après visite technique.</p>
+                <p class="text-lg font-black text-brand-dark mb-2" id="ibo-empty-title">Habillage d'escaliers en carrelage</p>
+                <p class="text-sm text-gray-600 leading-relaxed mb-6" id="ibo-empty-text">Nous habillons les escaliers droits et tournants en carrelage, marches découpées pièce par pièce. En attendant les photos de nos prochains chantiers d'escalier, demandez-nous des exemples et un premier jet de devis gratuit sous 48h, puis, après acceptation, visite technique et devis définitif.</p>
                 <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20pour%20un%20escalier%20en%20carrelage." target="_blank" rel="noopener noreferrer" class="bg-brand-red text-white px-6 py-3 rounded-2xl font-black text-sm hover:bg-red-700 transition" id="ibo-empty-link">DEVIS ESCALIER GRATUIT →</a>
             </div>
 
             <div id="ibo-cat-cta" class="mt-12 p-8 rounded-3xl bg-[#111111] text-white">
                 <h3 class="text-xl font-black mb-2" id="ibo-cat-cta-title">Un projet similaire ?</h3>
-                <p class="text-sm text-gray-300 leading-relaxed mb-6" id="ibo-cat-cta-text">Visite technique gratuite à Chambéry et dans le Grand Chambéry, devis détaillé sous 48h, garantie décennale sur l'ensemble des travaux.</p>
+                <p class="text-sm text-gray-300 leading-relaxed mb-6" id="ibo-cat-cta-text">Premier jet de devis gratuit sous 48h à Chambéry et dans le Grand Chambéry, puis visite technique après acceptation et devis définitif, garantie décennale sur l'ensemble des travaux.</p>
                 <div class="flex flex-wrap gap-4">
                     <a id="ibo-cat-cta-link" href="prix-pose-carrelage-chambery.html" class="bg-brand-red text-white px-6 py-3 rounded-2xl font-black text-sm hover:bg-red-700 transition">Voir nos tarifs indicatifs</a>
                     <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit." target="_blank" rel="noopener noreferrer" class="bg-white/10 border border-white/20 text-white px-6 py-3 rounded-2xl font-bold text-sm hover:bg-white/20 transition">Devis WhatsApp</a>
@@ -1503,11 +1503,11 @@
                 </div>
                 <div class="bg-white p-8 rounded-3xl border border-gray-200 shadow-sm">
                     <h3 class="text-lg font-black text-brand-dark mb-3">Réalisez-vous aussi les escaliers en carrelage ?</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">Oui, nous habillons les escaliers droits et tournants en carrelage ou grès cérame, marches et contremarches découpées pièce par pièce avec nez de marche assortis. Chaque escalier est chiffré sur devis après visite technique, car un escalier droit et un escalier tournant ne demandent pas le même travail.</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">Oui, nous habillons les escaliers droits et tournants en carrelage ou grès cérame, marches et contremarches découpées pièce par pièce avec nez de marche assortis. Chaque escalier est chiffré sur devis définitif, après visite technique réalisée à la suite de l'acceptation du premier jet de devis gratuit sous 48h, car un escalier droit et un escalier tournant ne demandent pas le même travail.</p>
                 </div>
                 <div class="bg-white p-8 rounded-3xl border border-gray-200 shadow-sm">
                     <h3 class="text-lg font-black text-brand-dark mb-3">Comment obtenir un devis pour un projet similaire ?</h3>
-                    <p class="text-sm text-gray-600 leading-relaxed">Envoyez-nous des photos et les mesures de votre pièce par WhatsApp ou via le formulaire de devis : nous organisons une visite technique gratuite à Chambéry et dans le Grand Chambéry, puis un devis détaillé poste par poste sous 48h, sans engagement. Tous nos travaux sont couverts par la garantie décennale.</p>
+                    <p class="text-sm text-gray-600 leading-relaxed">Envoyez-nous des photos et les mesures de votre pièce par WhatsApp ou via le formulaire de devis : nous vous envoyons un premier jet de devis gratuit sous 48h ; après votre acceptation, nous organisons la visite technique à Chambéry et dans le Grand Chambéry, puis nous établissons le devis définitif poste par poste, sans engagement. Tous nos travaux sont couverts par la garantie décennale.</p>
                 </div>
             </div>
             <p class="text-sm text-gray-600 mt-8">Voir aussi : <a href="douche-italienne-chambery.html" class="text-brand-red font-bold hover:underline">nos douches à l'italienne</a>, <a href="renovation-salle-de-bain-chambery.html" class="text-brand-red font-bold hover:underline">la rénovation de salle de bain</a>, <a href="carrelage-grand-format-coupe-45-chambery.html" class="text-brand-red font-bold hover:underline">les grands formats et coupes à 45°</a> et <a href="prix-pose-carrelage-chambery.html" class="text-brand-red font-bold hover:underline">nos tarifs de pose à Chambéry</a>.</p>
@@ -1517,9 +1517,9 @@
     <section class="py-16 bg-[#111111] text-white border-t border-gray-800">
         <div class="max-w-6xl mx-auto px-6 text-center">
             <h2 class="text-3xl md:text-4xl font-black tracking-tight mb-4">Votre chantier, notre prochaine photo</h2>
-            <p class="text-gray-300 max-w-2xl mx-auto leading-relaxed mb-8">Envoyez-nous les photos et les mesures de votre pièce : visite technique gratuite à Chambéry et dans le Grand Chambéry, devis détaillé sous 48h, garantie décennale incluse.</p>
+            <p class="text-gray-300 max-w-2xl mx-auto leading-relaxed mb-8">Envoyez-nous les photos et les mesures de votre pièce : premier jet de devis gratuit sous 48h à Chambéry et dans le Grand Chambéry, puis visite technique après acceptation et devis définitif, garantie décennale incluse.</p>
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit." target="_blank" rel="noopener noreferrer" class="bg-brand-red text-white px-8 py-4 rounded-2xl font-black text-base hover:bg-red-700 transition">DEVIS GRATUIT SOUS 48H →</a>
+                <a href="https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit." target="_blank" rel="noopener noreferrer" class="bg-brand-red text-white px-8 py-4 rounded-2xl font-black text-base hover:bg-red-700 transition">PREMIER JET DE DEVIS GRATUIT SOUS 48H →</a>
                 <a href="index.html#contact" class="bg-white/10 border border-white/20 text-white px-8 py-4 rounded-2xl font-bold text-base hover:bg-white/20 transition">Formulaire de devis</a>
             </div>
         </div>
@@ -1594,7 +1594,7 @@
                 <button type="button" onclick="poserQuestionRapide('delais')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">⏱️ Délais (SDB / Villa)</button>
                 <button type="button" onclick="poserQuestionRapide('tarifs')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">💶 Tarifs &amp; Devis</button>
                 <button type="button" onclick="poserQuestionRapide('vente')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">🛒 Vente Carrelage</button>
-                <button type="button" onclick="poserQuestionRapide('xxl45')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">📐 Coupe 45° &amp; Douche</button>
+                <button type="button" onclick="poserQuestionRapide('xxl45')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">Coupe 45° &amp; Douche</button>
                 <button type="button" onclick="poserQuestionRapide('chape')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">🔥 Chape &amp; Mousse</button>
                 <button type="button" onclick="poserQuestionRapide('terrasse')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">🌿 Terrasse &amp; Plots</button>
                 <button type="button" onclick="poserQuestionRapide('pro')" class="flex-shrink-0 bg-gray-100 hover:bg-brand-dark hover:text-white text-brand-dark font-bold text-[11px] px-3 py-1.5 rounded-full transition cursor-pointer">🏔️ Chalets &amp; Architectes</button>
@@ -1734,7 +1734,7 @@
                 "<p class='font-black text-brand-red'>Ce qui nous distingue des autres entreprises :</p>" +
                 "<p>• <strong>Artisan diplômé :</strong> Ibrahim Gunes est titulaire du <strong>CAP Carreleur (Lycée du Nivolet)</strong> avec plus de <strong>10 ans d'expérience terrain</strong>.</p>" +
                 "<p>• <strong>Avis clients prouvés :</strong> Note parfaite de <strong>5,0/5 sur Google (plus de 50 avis vérifiés)</strong>.</p>" +
-                "<p>• <strong>Rapidité sans compromis :</strong> Une salle de bain de <strong>20 m² est posée et finie en 2,5 jours</strong> (30 m² en 3 jours), et chantier laissé propre chaque soir.</p>" +
+                "<p>• <strong>Rapidité sans compromis :</strong> Le délai d'une salle de bain dépend de la surface et des finitions et est précisé dans le devis définitif, et chantier laissé propre chaque soir.</p>" +
                 "<p>• <strong>Sérénité totale :</strong> Interlocuteur unique, <strong>Garantie Décennale active</strong> et tous les formats posés de A à Z.</p>",
 
             formats:
@@ -1749,10 +1749,10 @@
                 "<p>• <strong>Salle de bain 20 m² :</strong> Réalisée en <strong>2 jours et demi</strong> finitions comprises.</p>" +
                 "<p>• <strong>Grande salle de bain 30 m² :</strong> Réalisée en <strong>3 jours</strong> (2 jours de pose + 1 jour de finitions), hors démolition lourde ou étanchéité préalable.</p>" +
                 "<p>• <strong>Villa ou Chalet complet :</strong> Organisation adaptée aux villas et chalets complets, planning confirmé au devis.</p>" +
-                "<p>• <strong>Devis gratuit :</strong> Réponse sous <strong>48 h ouvrées</strong> pour organiser la visite technique ; devis détaillé après visite.</p>",
+                "<p>• <strong>Premier jet de devis gratuit :</strong> Réponse sous <strong>48 h ouvrées</strong> ; après acceptation, visite technique puis devis définitif.</p>",
 
             tarifs:
-                "<p class='font-black text-brand-dark'>💶 Tarifs &amp; Devis Gratuit sous 48h :</p>" +
+                "<p class='font-black text-brand-dark'>💶 Tarifs &amp; Premier jet de devis gratuit sous 48h :</p>" +
                 "<p>Chaque chantier dépend du format des carreaux, de l'état du support et des finitions.</p>" +
                 "<p>• <strong>2 formules au choix :</strong> <strong>Fourniture + Pose</strong> (avec nos remises pros POINT.P) ou <strong>Pose seule</strong> de vos carreaux déjà achetés.</p>" +
                 "<p>• <strong>Partenaires Pros :</strong> Grille tarifaire préférentielle pour les architectes et constructeurs assurant un flux régulier.</p>",
@@ -1762,7 +1762,7 @@
                 "<p>Visitez librement les showroom <strong>POINT.P (Chambéry / Albertville / Bourg-Saint-Maurice / Annecy)</strong>, notez les références de votre choix (tous formats de A à Z) et <strong>nous commandons pour vous à nos tarifs professionnels</strong> avec livraison sur chantier.</p>",
 
             xxl45:
-                "<p class='font-black text-brand-dark'>📐 Coupes à 45°, Niches &amp; Douche Italienne :</p>" +
+                "<p class='font-black text-brand-dark'>Coupes à 45°, Niches &amp; Douche Italienne :</p>" +
                 "<p>• <strong>Onglets à 45° :</strong> Façonnage manuel et polissage des arêtes sur encadrements de fenêtres, niches de douche, banquettes et bâti-supports WC pour un rendu haut de gamme en onglet 45° ou profilé inoxs plastiques.</p>" +
                 "<p>• <strong>Douche à l'italienne :</strong> Étanchéité SPEC/SEL, receveur extra-plat carrelé ou caniveau linéaire invisible.</p>",
 
@@ -1777,7 +1777,7 @@
             pro:
                 "<p class='font-black text-brand-dark'>🏔️ Chalets de Prestige, Architectes &amp; Constructeurs (2027) :</p>" +
                 "<p>• <strong>Stations &amp; Villas :</strong> Intervention à Courchevel, Méribel, Megève, Val d'Isère, Tignes et Annecy avec respect strict des plannings d'intersaison, espaces spa/hammam/sauna et ski-rooms.</p>" +
-                "<p>• <strong>Évolution EURL 2027 :</strong> Passage en société <strong>EURL prévu début janvier 2027</strong>, organisation adaptée aux villas et chalets complets, planning confirmé au devis et réceptions sans réserve.</p>",
+                "<p>• <strong>Évolution EURL 2027 :</strong> Passage en société <strong>EURL prévu début janvier 2027</strong>, organisation adaptée aux villas et chalets complets, planning confirmé au devis et réceptions soignées.</p>",
 
             garantie:
                 "<p class='font-black text-brand-dark'>🛡️ Garantie Décennale &amp; Zone Grand Chambéry (150 km) :</p>" +
@@ -1791,7 +1791,7 @@
             delais: "⏱️ Quels sont vos délais (salle de bain / villa) ?",
             tarifs: "💶 Comment fonctionnent vos tarifs et devis ?",
             vente: "🛒 Vendez-vous aussi le carrelage ?",
-            xxl45: "📐 Faites-vous les coupes à 45° et douches italiennes ?",
+            xxl45: "Faites-vous les coupes à 45° et douches italiennes ?",
             chape: "🔥 Réalisez-vous la chape liquide et la mousse projetée ?",
             terrasse: "🌿 Posez-vous les terrasses et dalles sur plots ?",
             pro: "🏔️ Travaillez-vous sur les chalets de luxe et avec les architectes ?",
@@ -1817,7 +1817,7 @@
                 var surfAffichage = matchSurface[1].replace(".", ",");
                 if (surfNum > 0) {
                     if (surfNum <= 22) {
-                        noteSurface = "<p class='bg-red-50 border border-red-200 rounded-xl p-2.5 text-brand-dark'><strong>Estimation pour " + surfAffichage + " m² :</strong> Comptez environ <strong>2,5 jours</strong> finitions comprises pour une salle de bain (ou 1 à 2 jours pour un sol ou une crédence).</p>";
+                        noteSurface = "<p class='bg-red-50 border border-red-200 rounded-xl p-2.5 text-brand-dark'><strong>Estimation pour " + surfAffichage + " m² :</strong> Comptez environ <strong>quelques jours selon la surface et les finitions</strong> finitions comprises pour une salle de bain (ou 1 à 2 jours pour un sol ou une crédence).</p>";
                     } else if (surfNum <= 35) {
                         noteSurface = "<p class='bg-red-50 border border-red-200 rounded-xl p-2.5 text-brand-dark'><strong>Estimation pour " + surfAffichage + " m² :</strong> Comptez environ <strong>3 jours</strong> (2 jours de pose + 1 jour de finitions) pour une salle de bain complète.</p>";
                     } else {
@@ -1867,11 +1867,11 @@
             }
             if (/(merci|parfait|super|top|nickel|ok)/.test(txt)) {
                 return noteSurface +
-                    "<p>Avec grand plaisir ! Si vous souhaitez recevoir votre <strong>devis gratuit sous 48h</strong>, cliquez sur le bouton vert ci-dessous pour transférer directement votre demande à <strong>Ibrahim (07 60 50 11 10)</strong> sur WhatsApp.</p>";
+                    "<p>Avec grand plaisir ! Si vous souhaitez recevoir votre <strong>premier jet de devis gratuit sous 48h</strong>, cliquez sur le bouton vert ci-dessous pour transférer directement votre demande à <strong>Ibrahim (07 60 50 11 10)</strong> sur WhatsApp.</p>";
             }
 
             return noteSurface +
-                "<p>Merci pour votre message ! De A à Z, <strong>Ibrahim GUNES</strong> étudie directement votre demande (carrelage tous formats, chape liquide, chalet ou terrasse) pour un chiffrage précis sous 48h.</p>" +
+                "<p>Merci pour votre message ! De A à Z, <strong>Ibrahim GUNES</strong> étudie directement votre demande (carrelage tous formats, chape liquide, chalet ou terrasse) pour un premier jet de devis gratuit sous 48h, puis, après acceptation, visite technique et devis définitif.</p>" +
                 "<p>Cliquez sur un thème ci-dessous ou appuyez sur <strong>Transférer ma demande sur WhatsApp</strong> pour échanger en direct au <strong>07 60 50 11 10</strong>.</p>";
         }
 
@@ -1933,14 +1933,14 @@
       var ctaText = document.getElementById('ibo-cat-cta-text');
       var ctaLink = document.getElementById('ibo-cat-cta-link');
       var CTA = {
-        tous: ['Un projet similaire ?', "Visite technique gratuite à Chambéry et dans le Grand Chambéry, devis détaillé sous 48h, garantie décennale sur l'ensemble des travaux.", 'prix-pose-carrelage-chambery.html', 'Voir nos tarifs indicatifs'],
+        tous: ['Un projet similaire ?', "Premier jet de devis gratuit sous 48h à Chambéry et dans le Grand Chambéry, puis visite technique après acceptation et devis définitif, garantie décennale sur l'ensemble des travaux.", 'prix-pose-carrelage-chambery.html', 'Voir nos tarifs indicatifs'],
         sdb: ['Une salle de bain comme celle-ci ?', "Rénovation complète de salle de bain : démolition, étanchéité SPEC/SEL, carrelage sol et murs, niches à 45°. Budget indicatif et délais sur notre page dédiée.", 'renovation-salle-de-bain-chambery.html', 'Rénovation salle de bain →'],
         douche: ['Envie d\'une douche à l\'italienne ?', "Caniveau linéaire invisible, pentes maîtrisées, niches en onglet poli à 45° et étanchéité SPEC/SEL : découvrez notre prestation douche à l'italienne à Chambéry.", 'douche-italienne-chambery.html', 'Douche à l\'italienne →'],
         sols: ['Un sol en grand format, une chape neuve ?', "Grands formats 60×120 et 120×120, chape liquide anhydrite et mousse projetée : le sol parfait commence par une préparation parfaite.", 'carrelage-grand-format-coupe-45-chambery.html', 'Grand format & chape →'],
-        escaliers: ['Un escalier en carrelage ?', "Escaliers droits et tournants habillés pièce par pièce, nez de marche assortis : chaque escalier est chiffré sur devis après visite technique gratuite.", 'prix-pose-carrelage-chambery.html', 'Voir nos tarifs indicatifs'],
+        escaliers: ['Un escalier en carrelage ?', "Escaliers droits et tournants habillés pièce par pièce, nez de marche assortis : chaque escalier est chiffré sur devis définitif, après visite technique réalisée à la suite de l'acceptation du premier jet de devis gratuit sous 48h.", 'prix-pose-carrelage-chambery.html', 'Voir nos tarifs indicatifs'],
         coupe45: ['Des finitions à 45° en onglet 45° ou profilé inox ?', "Onglets polis à 45° sur niches, fenêtres et angles : la finition artisanale qui distingue une pose haut de gamme. Découvrez notre savoir-faire.", 'carrelage-grand-format-coupe-45-chambery.html', 'Coupes à 45° →'],
         terrasses: ['Une terrasse qui dure ?', "Dalles grès cérame 20 mm sur plots ou collées, découpes arrondies et finitions résistantes au gel alpin : nos terrasses en Savoie.", 'terrasse-piscine-dalle-sur-plots-savoie.html', 'Terrasses & piscines →'],
-        avantapres: ['Votre avant / après commence ici', "Glissez le curseur sur nos sept comparaisons : salles de bain rénovées, sols de séjour et couloirs recarrelés, terrasse carrelée. Visite technique gratuite et devis détaillé sous 48h.", 'renovation-salle-de-bain-chambery.html', 'Rénovation salle de bain →']
+        avantapres: ['Votre avant / après commence ici', "Glissez le curseur sur nos sept comparaisons : salles de bain rénovées, sols de séjour et couloirs recarrelés, terrasse carrelée. Visite technique gratuite et premier jet de devis gratuit sous 48h.", 'renovation-salle-de-bain-chambery.html', 'Rénovation salle de bain →']
       };
       function visibleItems() { return items.filter(function (it) { return !it.hidden; }); }
       var limit = 24; var currentKey = 'tous'; var moreWrap = document.createElement('div'); moreWrap.style.cssText = 'text-align:center;margin:28px 0 8px'; var moreBtn = document.createElement('button'); moreBtn.type = 'button'; moreBtn.id = 'ibo-load-more'; moreBtn.style.cssText = 'background:#111827;color:#fff;font-weight:800;padding:14px 28px;border-radius:12px;border:0;cursor:pointer;font-size:15px'; moreWrap.appendChild(moreBtn); var galleryEl = document.querySelector('div.ibo-gallery'); if (galleryEl && galleryEl.parentNode) galleryEl.parentNode.insertBefore(moreWrap, emptyEl); moreBtn.addEventListener('click', function () { limit += 24; applyFilter(currentKey); if (window.gtag) gtag('event', 'galerie_load_more', { event_category: 'engagement' }); }); function applyFilter(key) { currentKey = key;
@@ -1956,8 +1956,8 @@
         emptyEl.classList.toggle('is-visible', n === 0);
         if (n === 0) {
           var EMPTY = {
-            escaliers: ["Photos d'escaliers bientôt disponibles", "Nous habillons les escaliers droits et tournants en carrelage, marches découpées pièce par pièce. En attendant les photos de nos prochains chantiers d'escalier, demandez-nous des exemples et un devis gratuit après visite technique.", "https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20pour%20un%20escalier%20en%20carrelage.", "DEVIS ESCALIER GRATUIT →"],
-            avantapres: ["Comparaisons avant / après bientôt disponibles", "Nos prochains chantiers photographiés avant et après travaux arrivent ici très bientôt. En attendant, parcourez nos salles de bain et douches réalisées, ou demandez un devis gratuit après visite technique.", "https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit.", "DEVIS GRATUIT →"]
+            escaliers: ["Habillage d'escaliers en carrelage", "Nous habillons les escaliers droits et tournants en carrelage, marches découpées pièce par pièce. En attendant les photos de nos prochains chantiers d'escalier, demandez-nous des exemples et un premier jet de devis gratuit sous 48h, puis, après acceptation, visite technique et devis définitif.", "https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20pour%20un%20escalier%20en%20carrelage.", "DEVIS ESCALIER GRATUIT →"],
+            avantapres: ["Comparaisons avant / après de nos chantiers", "Nous habillons les escaliers droits et tournants en carrelage, marches et contremarches assorties au sol. Parcourez aussi nos salles de bain et douches réalisées, ou demandez un premier jet de devis gratuit sous 48h, puis, après acceptation, visite technique et devis définitif.", "https://wa.me/33760501110?text=Bonjour%20IBO%20CARRELAGE%2C%20je%20souhaite%20un%20devis%20gratuit.", "DEVIS GRATUIT →"]
           };
           var em = EMPTY[key] || EMPTY.escaliers;
           document.getElementById('ibo-empty-title').textContent = em[0];
